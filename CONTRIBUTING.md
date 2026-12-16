@@ -81,3 +81,28 @@ python scripts/prepare_pack.py compare EXISTING.zip CANDIDATE.zip
 python scripts/validate_catalog.py
 python -m unittest discover -s scripts -p "test_*.py"
 ```
+
+## Variants, retired entries and author-hosted packs
+
+When a game already has a pack, give the new one an optional `variant` label
+taken from its own metadata (author, version, format, edition or coverage) and
+end its `name` with it after an em dash, for example
+`Persona 4 HD Texture Pack — by Panda_Venom`. Pack names must be unique;
+EmuCoreX versions that ignore `variant` still show the full name.
+
+Entries removed as duplicates are not deleted from history: their download
+URLs and fingerprints move to the `retired` ledger in `catalog-audit.json`.
+`register_batch.py` and `validate_catalog.py` reject any candidate that reuses
+a retired archive, manifest or texture set.
+
+A pack can also be linked instead of mirrored, for example when redistribution
+is not explicitly allowed and the author already publishes a suitable ZIP.
+Add `"externalDownloadUrl"` to the manifest item with the author's immutable
+URL (a tagged release asset, or `https://codeload.github.com/OWNER/REPO/zip/SHA`
+pinned to a full commit SHA), put the downloaded author archive in the source
+directory and its `prepare_pack.py` derivative in the ready directory. The
+catalog then lists the author's archive size and SHA-256; the audit records
+`"hosting": "author"` plus the derivative digest used for duplicate checks.
+The author's archive must already use an installable layout
+(`SERIAL/replacements/...`, `replacements/...` or a codeload root) without
+original dumps, screenshots or other images that EmuCoreX would install.

@@ -7,18 +7,64 @@ import argparse
 import hashlib
 import json
 import os
+import re
 import sys
 import tempfile
 from pathlib import Path
 from typing import Any
+from urllib.parse import unquote, urlparse
 
 from prepare_pack import PackError, PackSummary, validate
 
 MAX_GITHUB_ASSET_BYTES = 2 * 1024 * 1024 * 1024
+TIMESTAMP_RE = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$")
+VARIANT_SEPARATOR = " \u2014 "
 
 
 class RegistrationError(ValueError):
     pass
+
+
+def external_download_url(value: object, repository: str) -> str | None:
+    """Return an author-hosted download URL, or None for a mirrored asset.
+
+    Author-hosted entries link the creator's own immutable archive (a tagged
+    release asset or a codeload archive pinned to a full commit SHA) instead
+    of a copy in this repository's releases.
+    """
+    if value is None:
+        return None
+    if not isinstance(value, str) or not value.strip():
+        raise RegistrationError("externalDownloadUrl must be a non-empty HTTPS URL")
+    url = value.strip()
+    parsed = urlparse(url)
+    if parsed.scheme != "https" or not parsed.netloc or parsed.query or parsed.fragment:
+        raise RegistrationError(f"externalDownloadUrl must be a plain HTTPS URL: {url}")
+    if f"/{repository.lower()}/" in parsed.path.lower():
+        raise RegistrationError(
+            "externalDownloadUrl must point at the author's host, not this repository"
+        )
+    host = parsed.netloc.lower()
+    segments = [segment for segment in parsed.path.split("/") if segment]
+    if host == "codeload.github.com":
+        if len(segments) != 4 or segments[2] != "zip" or not re.fullmatch(
+            r"[0-9a-f]{40}", segments[3]
+        ):
+            raise RegistrationError(
+                "codeload URLs must be pinned to a full commit SHA: "
+                "https://codeload.github.com/OWNER/REPO/zip/SHA"
+            )
+    elif host == "github.com":
+        if len(segments) < 6 or segments[2:4] != ["releases", "download"] or segments[4] in (
+            "latest",
+            "nightly",
+        ):
+            raise RegistrationError(
+                "GitHub URLs must name a tagged release asset, not a moving branch or tag"
+            )
+    if not unquote(segments[-1] if segments else ""):
+        raise RegistrationError(f"externalDownloadUrl has no file name: {url}")
+    return url
 
 
 def load_json(path: Path) -> Any:
@@ -200,6 +246,10 @@ def provenance_keys(
 
 
 def register(args: argparse.Namespace) -> tuple[dict[str, Any], dict[str, Any]]:
+    if not TIMESTAMP_RE.fullmatch(str(args.verified_at)):
+        raise RegistrationError(
+            "--verified-at must be an ISO 8601 UTC timestamp such as 2026-01-01T00:00:00Z"
+        )
     catalog = load_json(args.catalog)
     audit = load_json(args.audit)
     manifest = load_json(args.manifest)
@@ -243,6 +293,20 @@ def register(args: argparse.Namespace) -> tuple[dict[str, Any], dict[str, Any]]:
     existing_source_hashes: set[str] = set(existing_archive_hashes)
     existing_manifest_hashes: set[str] = set()
     existing_content_hashes: set[str] = set()
+    # Retired entries keep their fingerprints so the same archive or texture
+    # set cannot quietly return under a new name.
+    for record in audit.get("retired", []):
+        existing_archive_hashes.add(str(record.get("sha256", "")).upper())
+        existing_source_hashes.add(str(record.get("sha256", "")).upper())
+        for field, target in (
+            ("sourceSha256", existing_source_hashes),
+            ("manifestSha256", existing_manifest_hashes),
+            ("contentSetSha256", existing_content_hashes),
+        ):
+            if record.get(field):
+                target.add(str(record[field]).upper())
+        existing_urls.update(record.get("downloadUrls", []))
+        existing_ids.add(str(record.get("catalogId", "")))
     for batch in audit_batches:
         if batch.get("id") == args.batch_id:
             raise RegistrationError(f"audit batch already exists: {args.batch_id}")
@@ -250,6 +314,8 @@ def register(args: argparse.Namespace) -> tuple[dict[str, Any], dict[str, Any]]:
             existing_source_hashes.add(entry["sourceSha256"].upper())
             existing_manifest_hashes.add(entry["manifestSha256"].upper())
             existing_content_hashes.add(entry["contentSetSha256"].upper())
+            if entry.get("derivativeSha256"):
+                existing_archive_hashes.add(str(entry["derivativeSha256"]).upper())
 
     new_entries: list[dict[str, Any]] = []
     audit_entries: list[dict[str, Any]] = []
@@ -293,6 +359,11 @@ def register(args: argparse.Namespace) -> tuple[dict[str, Any], dict[str, Any]]:
                 raise RegistrationError(
                     f"{label}.sourceVariantEvidence must be a non-empty array"
                 )
+        external_url = external_download_url(
+            item.get("externalDownloadUrl"), args.repository
+        )
+        if external_url is not None and asset_parts:
+            raise RegistrationError(f"{label}: author-hosted entries cannot be split into parts")
         source_path = args.source_dir / source_file
         archive_path = args.ready_dir / asset_name
         if not archive_path.is_file():
@@ -312,6 +383,14 @@ def register(args: argparse.Namespace) -> tuple[dict[str, Any], dict[str, Any]]:
         summary = summary or validate(archive_path)
         physical_asset_names = asset_parts or [asset_name]
         physical_assets = [args.ready_dir / name for name in physical_asset_names]
+        if external_url is not None:
+            # The author's archive is what EmuCoreX downloads; the normalized
+            # derivative only supplies the texture count and fingerprints.
+            if not source_path.is_file():
+                raise RegistrationError(
+                    f"author-hosted entries need the downloaded source archive: {source_path}"
+                )
+            physical_assets = []
         for physical_asset in physical_assets:
             if not physical_asset.is_file():
                 raise RegistrationError(f"release asset is missing: {physical_asset}")
@@ -321,18 +400,27 @@ def register(args: argparse.Namespace) -> tuple[dict[str, Any], dict[str, Any]]:
                 )
         if asset_parts and sum(path.stat().st_size for path in physical_assets) != summary.sizeBytes:
             raise RegistrationError(f"multipart size does not reconstruct: {asset_name}")
-        download_urls = [
-            f"https://github.com/{args.repository}/releases/download/"
-            f"{args.release_tag}/{name}"
-            for name in physical_asset_names
-        ]
+        if external_url is not None:
+            download_urls = [external_url]
+            published_sha256 = source_sha256
+            published_bytes = source_path.stat().st_size
+            published_name = unquote(urlparse(external_url).path.rsplit("/", 1)[-1])
+        else:
+            download_urls = [
+                f"https://github.com/{args.repository}/releases/download/"
+                f"{args.release_tag}/{name}"
+                for name in physical_asset_names
+            ]
+            published_sha256 = summary.sha256
+            published_bytes = summary.sizeBytes
+            published_name = asset_name
         download_url = download_urls[0]
         if catalog_id in existing_ids:
             raise RegistrationError(f"duplicate catalog id: {catalog_id}")
         duplicate_url = next((url for url in download_urls if url in existing_urls), None)
         if duplicate_url is not None:
             raise RegistrationError(f"duplicate download URL: {duplicate_url}")
-        if summary.sha256 in existing_archive_hashes:
+        if summary.sha256 in existing_archive_hashes or published_sha256 in existing_archive_hashes:
             raise RegistrationError(f"duplicate normalized archive: {asset_name}")
         if source_sha256 in existing_source_hashes:
             raise RegistrationError(f"duplicate source archive: {source_file}")
@@ -341,9 +429,19 @@ def register(args: argparse.Namespace) -> tuple[dict[str, Any], dict[str, Any]]:
         if summary.contentSetSha256 in existing_content_hashes:
             raise RegistrationError(f"duplicate texture content set: {asset_name}")
 
+        variant = catalog_fields.get("variant")
+        if variant is not None and (
+            not isinstance(variant, str)
+            or not variant.strip()
+            or not str(catalog_fields["name"]).endswith(VARIANT_SEPARATOR + variant)
+        ):
+            raise RegistrationError(
+                f"{label}.catalog.variant must be text that ends the pack name after ' \u2014 '"
+            )
         entry = {
             "id": catalog_fields["id"],
             "name": catalog_fields["name"],
+            **({"variant": variant} if variant is not None else {}),
             "gameTitle": catalog_fields["gameTitle"],
             "serials": catalog_fields["serials"],
             "version": catalog_fields["version"],
@@ -353,8 +451,8 @@ def register(args: argparse.Namespace) -> tuple[dict[str, Any], dict[str, Any]]:
             "downloadUrl": download_url,
             "sourceUrl": source_url,
             "license": catalog_fields["license"],
-            "sizeBytes": summary.sizeBytes,
-            "sha256": summary.sha256,
+            "sizeBytes": published_bytes,
+            "sha256": published_sha256,
             "fileCount": summary.fileCount,
             "previewUrls": catalog_fields.get("previewUrls", []),
         }
@@ -376,9 +474,14 @@ def register(args: argparse.Namespace) -> tuple[dict[str, Any], dict[str, Any]]:
                     f"{label}.sourceArtifact",
                 ),
                 "sourceSha256": source_sha256,
-                "assetName": asset_name,
+                "assetName": published_name,
                 **({"assetParts": asset_parts} if asset_parts else {}),
-                "normalizedSha256": summary.sha256,
+                "normalizedSha256": published_sha256,
+                **(
+                    {"hosting": "author", "derivativeSha256": summary.sha256}
+                    if external_url is not None
+                    else {}
+                ),
                 "manifestSha256": summary.manifestSha256,
                 "contentSetSha256": summary.contentSetSha256,
                 "comparedAgainst": item.get("comparedAgainst", []),
@@ -392,6 +495,7 @@ def register(args: argparse.Namespace) -> tuple[dict[str, Any], dict[str, Any]]:
         existing_ids.add(catalog_id)
         existing_urls.update(download_urls)
         existing_archive_hashes.add(summary.sha256)
+        existing_archive_hashes.add(published_sha256)
         existing_provenance_keys.update(candidate_provenance)
         existing_source_hashes.add(source_sha256)
         existing_manifest_hashes.add(summary.manifestSha256)

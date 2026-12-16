@@ -4,6 +4,7 @@ from tempfile import TemporaryDirectory
 
 from register_batch import (
     RegistrationError,
+    external_download_url,
     provenance_keys,
     resolve_source_sha256,
     sha256_file,
@@ -74,6 +75,32 @@ class SourceEvidenceTests(unittest.TestCase):
                 resolve_source_sha256(missing, 123, None)
             with self.assertRaises(RegistrationError):
                 resolve_source_sha256(missing, 123, "not-a-digest")
+
+
+class ExternalDownloadUrlTests(unittest.TestCase):
+    REPOSITORY = "sashkinbro/EmuCoreX-Textures"
+
+    def test_mirrored_entries_have_no_external_url(self):
+        self.assertIsNone(external_download_url(None, self.REPOSITORY))
+
+    def test_accepts_tagged_release_assets_and_pinned_codeload_archives(self):
+        release = "https://github.com/author/pack/releases/download/v1.0/Pack.zip"
+        codeload = "https://codeload.github.com/author/pack/zip/" + "a" * 40
+        self.assertEqual(external_download_url(release, self.REPOSITORY), release)
+        self.assertEqual(external_download_url(codeload, self.REPOSITORY), codeload)
+
+    def test_rejects_moving_or_unsafe_urls(self):
+        for url in (
+            "http://github.com/author/pack/releases/download/v1.0/Pack.zip",
+            "https://github.com/author/pack/releases/download/latest/Pack.zip",
+            "https://github.com/author/pack/archive/refs/heads/main.zip",
+            "https://codeload.github.com/author/pack/zip/refs/heads/main",
+            "https://example.com/pack.zip?token=secret",
+            "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/t/Pack.zip",
+            "",
+        ):
+            with self.subTest(url=url), self.assertRaises(RegistrationError):
+                external_download_url(url, self.REPOSITORY)
 
 
 if __name__ == "__main__":
