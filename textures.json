@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T12:00:00Z",
+  "generatedAt": "2026-12-16T14:00:00Z",
   "entries": [
     {
       "id": "xxtherockoxx-prince-of-persia-two-thrones-slus-21287-20260722",
@@ -7732,7 +7732,8 @@
     },
     {
       "id": "texture-pack-credited-to-curse-arms-by-the-curated-pcsx2-hd-texture-project-list-original-archive-filename-shinobi-hd-remaster-community-archive-slus-20459-20260728",
-      "name": "Shinobi HD Remaster",
+      "name": "Shinobi HD Remaster — by Curse_Arms",
+      "variant": "by Curse_Arms",
       "gameTitle": "Shinobi",
       "serials": ["SLUS-20459"],
       "version": "Complete public source snapshot",
@@ -14128,6 +14129,76 @@
           "sha256": "BC65BAE4DEBF493142DCE0A351A40B66A842440FD98C6AD99F4ACDE9F44FB0F9"
         }
       ]
+    },
+    {
+      "id": "therealafsan-shinobi-slus-20459-v2",
+      "name": "Shinobi HD Texture Pack — v2 by TheRealAfsan",
+      "variant": "v2 by TheRealAfsan",
+      "gameTitle": "Shinobi",
+      "serials": ["SLUS-20459"],
+      "version": "v2",
+      "authors": ["TheRealAfsan"],
+      "credits": "Created and published by TheRealAfsan (Real-ESRGAN 4x upscales with PS2 alpha handling). Linked to the author's own GitHub release.",
+      "description": "Work-in-progress pack: 372 textures covering the HUD, menus, stage title cards, Stage 1 and Stage 2. Made for Shinobi PS2 Recomp and also works with PCSX2-based emulators.",
+      "downloadUrl": "https://github.com/TheRealAfsan/Shinobi-PS2-HD-Texture-Pack-1/releases/download/v2/Shinobi-HD-Texture-Pack-v2.zip",
+      "sourceUrl": "https://github.com/TheRealAfsan/Shinobi-PS2-HD-Texture-Pack-1",
+      "license": "AGPL-3.0 (source repository licence)",
+      "sizeBytes": 222085485,
+      "sha256": "EF479BA4152841AC3E1DE4179BE2102F7E35553857014E1A1065907363D1F199",
+      "fileCount": 372,
+      "previewUrls": []
+    },
+    {
+      "id": "ariszou-gta-vice-city-stories-bc7-slus-21590-v0.1-wip",
+      "name": "Grand Theft Auto: Vice City Stories HD Texture Pack — BC7 v0.1 (WIP)",
+      "variant": "BC7 v0.1 (WIP)",
+      "gameTitle": "Grand Theft Auto: Vice City Stories",
+      "serials": ["SLUS-21590"],
+      "version": "v0.1-wip",
+      "authors": ["ArisZou"],
+      "credits": "Created and published by ArisZou (4x AI remaster encoded as BC7 DDS). Linked to the author's own GitHub release.",
+      "description": "Early work-in-progress pack with 735 BC7 DDS textures for explored districts; unvisited areas and interiors keep the original textures. NTSC-U only.",
+      "downloadUrl": "https://github.com/ArisZou/vcs-hd-textures/releases/download/v0.1-wip/GTA_VCS_SLUS-21590_HD_v0.1-wip_BC7.zip",
+      "sourceUrl": "https://github.com/ArisZou/vcs-hd-textures",
+      "license": "GPL-3.0 (source repository licence)",
+      "sizeBytes": 116893214,
+      "sha256": "95AD2B7AA52F9D9AC415EB1EE2B23D3DC362D652749AA5D3B2F7411A96AB0DB3",
+      "fileCount": 735,
+      "previewUrls": []
+    },
+    {
+      "id": "atreus171-ben-10-alien-force-slus-21815-v0.3",
+      "name": "Ben 10: Alien Force HD Texture Pack",
+      "gameTitle": "Ben 10: Alien Force",
+      "serials": ["SLUS-21815"],
+      "version": "v0.3",
+      "authors": ["Atreus171"],
+      "credits": "Created and published by Atreus171 (Upscayl UltraSharp upscales). Linked to the author's own GitHub release.",
+      "description": "Work-in-progress pack: HUD and menus for the whole game, stages 1 to 3 complete and stage 4 started; 3,275 PNG files including mipmaps.",
+      "downloadUrl": "https://github.com/Atreus171/Ben10-Alien-Force-PS2-HD-Textures/releases/download/v0.3/Ben10-Alien-Force-PS2-HD-Textures-v0.3.zip",
+      "sourceUrl": "https://github.com/Atreus171/Ben10-Alien-Force-PS2-HD-Textures",
+      "license": "See source repository terms",
+      "sizeBytes": 1113362102,
+      "sha256": "241D0203984D3B39411A912FF5F2C40FB15EE1BB50004AEF211018085918335E",
+      "fileCount": 3275,
+      "previewUrls": []
+    },
+    {
+      "id": "kyugg-chicken-little-slus-21088-0cb80ea",
+      "name": "Chicken Little HD Texture Pack",
+      "gameTitle": "Chicken Little",
+      "serials": ["SLUS-21088"],
+      "version": "0cb80ea",
+      "authors": ["KyuGG"],
+      "credits": "Created and published by KyuGG (HDcube4Compact AI upscales). Linked to the author's repository archive pinned to commit 0cb80ea.",
+      "description": "Complete pack covering the whole game with 3,430 PNG textures, tested by the author on the North American release.",
+      "downloadUrl": "https://codeload.github.com/KyuGG/chicken-little-hd-textures/zip/0cb80eaf22cc645a3219e2fe9727a6ae7ef8466e",
+      "sourceUrl": "https://github.com/KyuGG/chicken-little-hd-textures",
+      "license": "See source repository terms",
+      "sizeBytes": 649699249,
+      "sha256": "7A66ACD51DF30902C4D4124B85BF28B3F72B298C7F0E058E19AAAC546F7FA6C1",
+      "fileCount": 3430,
+      "previewUrls": []
     }
   ]
 }

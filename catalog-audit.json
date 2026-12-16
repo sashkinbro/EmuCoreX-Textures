@@ -9617,6 +9617,67 @@
           ]
         }
       ]
+    },
+    {
+      "id": "2026-12-16-020",
+      "verifiedAt": "2026-12-16T14:00:00Z",
+      "releaseTag": "author-hosted",
+      "entries": [
+        {
+          "catalogId": "therealafsan-shinobi-slus-20459-v2",
+          "sourceArtifact": "Shinobi-HD-Texture-Pack-v2.zip",
+          "sourceSha256": "EF479BA4152841AC3E1DE4179BE2102F7E35553857014E1A1065907363D1F199",
+          "assetName": "Shinobi-HD-Texture-Pack-v2.zip",
+          "normalizedSha256": "EF479BA4152841AC3E1DE4179BE2102F7E35553857014E1A1065907363D1F199",
+          "hosting": "author",
+          "derivativeSha256": "3E6E142980781BFDF48E49BA62B6A19829E9846C72D1182CBBDB93B370EE6BFE",
+          "manifestSha256": "6DC922B3D84FE70050BCD2CC268626C911014789BE17DB56F90E3E3F4D63D6CA",
+          "contentSetSha256": "D54C91CA03607A976C7FDA0E21CE62099514BF17D3846C2BB36C44FC3C18BBC3",
+          "comparedAgainst": [
+            "texture-pack-credited-to-curse-arms-by-the-curated-pcsx2-hd-texture-project-list-original-archive-filename-shinobi-hd-remaster-community-archive-slus-20459-20260728"
+          ]
+        },
+        {
+          "catalogId": "ariszou-gta-vice-city-stories-bc7-slus-21590-v0.1-wip",
+          "sourceArtifact": "GTA_VCS_SLUS-21590_HD_v0.1-wip_BC7.zip",
+          "sourceSha256": "95AD2B7AA52F9D9AC415EB1EE2B23D3DC362D652749AA5D3B2F7411A96AB0DB3",
+          "assetName": "GTA_VCS_SLUS-21590_HD_v0.1-wip_BC7.zip",
+          "normalizedSha256": "95AD2B7AA52F9D9AC415EB1EE2B23D3DC362D652749AA5D3B2F7411A96AB0DB3",
+          "hosting": "author",
+          "derivativeSha256": "48E4179619B66B5E967CAF5E51C2531E77F7D6128FC6E481BE887E3F910078E5",
+          "manifestSha256": "66DB28BA89767073814A1B69EA0354C9E245F5201A235AE8C8DB28710F52A9EF",
+          "contentSetSha256": "2860B255D68EE2B409E9E0C56F3E5D7A49A2BD841FF5B33ED11C61FE7B9AA397",
+          "comparedAgainst": [
+            "funnynamexyz-vice-city-stories-wip-slus-21590-20260726",
+            "asi-factory-gta-vcs-pc-textures-latest",
+            "pcsx2-hd-texture-packs-community-archive-grand-theft-auto-vice-city-stories-hd-remaster-community-archive-variant-slus-21590-20260912"
+          ]
+        },
+        {
+          "catalogId": "atreus171-ben-10-alien-force-slus-21815-v0.3",
+          "sourceArtifact": "Ben10-Alien-Force-PS2-HD-Textures-v0.3.zip",
+          "sourceSha256": "241D0203984D3B39411A912FF5F2C40FB15EE1BB50004AEF211018085918335E",
+          "assetName": "Ben10-Alien-Force-PS2-HD-Textures-v0.3.zip",
+          "normalizedSha256": "241D0203984D3B39411A912FF5F2C40FB15EE1BB50004AEF211018085918335E",
+          "hosting": "author",
+          "derivativeSha256": "F8CE77A2E922532CFEEB3E5495085FB5C77E315D9EDBBB233518578E3248A652",
+          "manifestSha256": "4F2D863B5C767B5A6D58DDAE86944A3A4934FBBFB6CC76E168BD30B1F13690A2",
+          "contentSetSha256": "C59D409F4CF0110F88090794D3D64332B45D9AAA44EB1D6EC358221B085EEFA9",
+          "comparedAgainst": []
+        },
+        {
+          "catalogId": "kyugg-chicken-little-slus-21088-0cb80ea",
+          "sourceArtifact": "chicken-little-hd-textures-0cb80eaf22cc645a3219e2fe9727a6ae7ef8466e.zip",
+          "sourceSha256": "7A66ACD51DF30902C4D4124B85BF28B3F72B298C7F0E058E19AAAC546F7FA6C1",
+          "assetName": "0cb80eaf22cc645a3219e2fe9727a6ae7ef8466e",
+          "normalizedSha256": "7A66ACD51DF30902C4D4124B85BF28B3F72B298C7F0E058E19AAAC546F7FA6C1",
+          "hosting": "author",
+          "derivativeSha256": "C12DB5CDC525299BC51979CAD11B1DEDC64DB75FBCBC2E5DA16D21122D0D9981",
+          "manifestSha256": "FB0A544C2C3BDF2B1C16FDE8A1AF5CC069C6FDA086733E1D29C9222976049775",
+          "contentSetSha256": "1612F823D7C3CBBD22B5D23CF50EAF4E14C36BE18FE5AF3E1AFBFF39D78088A6",
+          "comparedAgainst": []
+        }
+      ]
     }
   ],
   "retired": [
