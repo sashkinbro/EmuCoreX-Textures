@@ -724,16 +724,6 @@
           "comparedAgainst": []
         },
         {
-          "catalogId": "xxtherockoxx-silent-hill-origins-slus-21731-20260726",
-          "sourceArtifact": "S.h.O.hd.textures.xXThe.RockoXx.rar",
-          "sourceSha256": "8602C60C2BE8F20AA5898A2D58A6517286CFB252E10D445EFD21CD0D782EADA3",
-          "assetName": "silent-hill-origins-xxtherockoxx-slus-21731.zip",
-          "normalizedSha256": "EAD3FAA3BD8740D3D3BE052DA5B02342CC3E194C9D2737B94BB3F325DEA4FB1A",
-          "manifestSha256": "30B580F68B79074F5472A55EBC359517CC521AB827E13E702B2B7CC9440950D4",
-          "contentSetSha256": "DCA36F196332DA15383C6FA57FBEC50A713BEEE2056206A6FAAA2F82BDCE35BF",
-          "comparedAgainst": []
-        },
-        {
           "catalogId": "texmaster-peter-jackson-king-kong-sles-53703-20260726",
           "sourceArtifact": "SLES-53703.rar",
           "sourceSha256": "CADC893AD70AD6D9AEDCDD6B58DBA5B9942BDDE1044647982CC32DB39044CCD2",
@@ -2740,59 +2730,6 @@
           "comparedAgainst": []
         },
         {
-          "catalogId": "realism-texture-mod-created-let-s-make-a-soccer-team-realism-mod-v1-4a-texture-pack-sles-54151-20260728",
-          "sourceArtifact": "LMAST.Realism.V1.4a.zip",
-          "sourceSha256": "CA5CBD7BCCFFC5AA5BDD6B37DDA95C8425560B7B640B18D3DBBDF25BB6214734",
-          "assetName": "github-lmast-realism-nexxusdrako-v1.4a.zip",
-          "normalizedSha256": "07E1889B06A1C7130ECF0EFEED280CF5C6DE54CDC3B114D8B6D894EC54FC8A30",
-          "manifestSha256": "6AD622665C446F46E8B94D31C8BDAB4C53698A92F91B8886BA35B5724FE89346",
-          "contentSetSha256": "051A9E88ADE4A6BDBA2DCA8CFE200BFC4D5A4F1D55D9C4CC5EE296F0832D2892",
-          "comparedAgainst": []
-        },
-        {
-          "catalogId": "realism-texture-mod-created-let-s-make-a-soccer-team-realism-mod-v1-4b-texture-pack-sles-54151-20260728",
-          "sourceArtifact": "LMAST.Realism.V1.4b.zip",
-          "sourceSha256": "E0725AFEE4173395B38EC177AA777E93195C633BDE67A836CA78D6EAFC85FA0C",
-          "assetName": "github-lmast-realism-nexxusdrako-v1.4b.zip",
-          "normalizedSha256": "A1BB0572E36253AC01A32D8E232621FEFF893BD91FFB588B27C7E90A7C8923BD",
-          "manifestSha256": "029A8EF48D8313D3212EC2BC74DA64E42525B64B3C4F8DA300307E0AED1C5805",
-          "contentSetSha256": "95E427E3297AF8D4EBC28F6A4AE120478BAB1B2B81410A0DA43AED65DDEE58D6",
-          "comparedAgainst": [
-            "realism-texture-mod-created-let-s-make-a-soccer-team-realism-mod-v1-4a-texture-pack-sles-54151-20260728"
-          ],
-          "sourceVariantEvidence": [
-            {
-              "label": "Content-hash-distinct variant compared with published serial matches: realism-texture-mod-created-let-s-make-a-soccer-team-realism-mod-v1-4a-texture-pack-sles-54151-20260728",
-              "sourceUrl": "https://github.com/NexxusDrakoMultimedia/LMAST-Realism/releases/tag/V1.4b",
-              "manifestSha256": "029A8EF48D8313D3212EC2BC74DA64E42525B64B3C4F8DA300307E0AED1C5805",
-              "contentSetSha256": "95E427E3297AF8D4EBC28F6A4AE120478BAB1B2B81410A0DA43AED65DDEE58D6",
-              "relationToPublished": "different"
-            }
-          ]
-        },
-        {
-          "catalogId": "realism-texture-mod-created-let-s-make-a-soccer-team-realism-mod-v1-4c-texture-pack-sles-54151-20260728",
-          "sourceArtifact": "LMAST.Realism.V1.4c.zip",
-          "sourceSha256": "D292472DDE108B5F362B915982195787FA0E454B49C953BEC0171F638416F1E4",
-          "assetName": "github-lmast-realism-nexxusdrako-v1.4c.zip",
-          "normalizedSha256": "251C1CA94F844BFBE1DE9433FBE11846B1C44D2F2E7EEA1370F25AC619678620",
-          "manifestSha256": "6915160B55E2AA4554383261B73B933767C0FB038B49193DFF77454679A0064E",
-          "contentSetSha256": "FFFD2E6AF12D56A3EF0AB538173657F374018A1043970307E8E33068522068D1",
-          "comparedAgainst": [
-            "realism-texture-mod-created-let-s-make-a-soccer-team-realism-mod-v1-4a-texture-pack-sles-54151-20260728",
-            "realism-texture-mod-created-let-s-make-a-soccer-team-realism-mod-v1-4b-texture-pack-sles-54151-20260728"
-          ],
-          "sourceVariantEvidence": [
-            {
-              "label": "Content-hash-distinct variant compared with published serial matches: realism-texture-mod-created-let-s-make-a-soccer-team-realism-mod-v1-4a-texture-pack-sles-54151-20260728, realism-texture-mod-created-let-s-make-a-soccer-team-realism-mod-v1-4b-texture-pack-sles-54151-20260728",
-              "sourceUrl": "https://github.com/NexxusDrakoMultimedia/LMAST-Realism/releases/tag/V1.4c",
-              "manifestSha256": "6915160B55E2AA4554383261B73B933767C0FB038B49193DFF77454679A0064E",
-              "contentSetSha256": "FFFD2E6AF12D56A3EF0AB538173657F374018A1043970307E8E33068522068D1",
-              "relationToPublished": "different"
-            }
-          ]
-        },
-        {
           "catalogId": "realism-texture-mod-created-let-s-make-a-soccer-team-realism-mod-v1-5-texture-pack-sles-54151-20260728",
           "sourceArtifact": "LMAST.Realism.V1.5.zip",
           "sourceSha256": "7F1E5DAF3910694A261395746458BAC893BC9D4463434CB884E1BCE8CCF0AF9B",
@@ -3004,27 +2941,6 @@
           "comparedAgainst": []
         },
         {
-          "catalogId": "ai-upscaled-hd-texture-pack-created-mortal-kombat-armageddon-hd-v1-5-texture-pack-slus-21410-20260728",
-          "sourceArtifact": "SLUS-21410.rar",
-          "sourceSha256": "315C762C3098323DCF0C7713B9BA0D121304F434E09396826F18604520E7593C",
-          "assetName": "github-mortal-kombat-armageddon-ckiscxrsed-v1.5.zip",
-          "normalizedSha256": "BAB9E9D96A844ED61DB8303F62B34B48B96FA12D1D2F021D8C13C36B64126962",
-          "manifestSha256": "33EA416A2958B0DA1E7494D6136701B89D033243D603CC9F2068B0DD5FBB4BDF",
-          "contentSetSha256": "83D67248D92D3D100B9018B83EDC09A176A2A89066FC760394DF93C70744D110",
-          "comparedAgainst": [
-            "bl4ckh4nd-mortal-kombat-armageddon-slus-21410-20260728"
-          ],
-          "sourceVariantEvidence": [
-            {
-              "label": "Content-hash-distinct variant compared with published serial matches: bl4ckh4nd-mortal-kombat-armageddon-slus-21410-20260728",
-              "sourceUrl": "https://github.com/ckiscxrsed/Mortal-Kombat-Armageddon-HD-Textures/releases/tag/v1.5",
-              "manifestSha256": "33EA416A2958B0DA1E7494D6136701B89D033243D603CC9F2068B0DD5FBB4BDF",
-              "contentSetSha256": "83D67248D92D3D100B9018B83EDC09A176A2A89066FC760394DF93C70744D110",
-              "relationToPublished": "different"
-            }
-          ]
-        },
-        {
           "catalogId": "mortal-kombat-deception-remastered-texture-pack-created-mortal-kombat-deception-remastered-1-13-texture-pack-slus-20881-20260728",
           "sourceArtifact": "github-mortal-kombat-deception-vstar925.7z",
           "sourceSha256": "A80F78D68F9C6DC3D810F2E6F2DBCF2038CC37D8A55AFDE39C8ED2311DD22C51",
@@ -3082,28 +2998,6 @@
               "sourceUrl": "https://www.mediafire.com/file_premium/z6xs7umxa1o3tes/Gran_Turismo_3.7z/file",
               "manifestSha256": "1CB759440470875A8A39C6C7FBE1F40EEE5C0A5BE7BF62789876AB2BF30021C5",
               "contentSetSha256": "9E6515914F930A6BF638BA12E232A6608032C6A73AFAC4611BEFD99A72BE9109",
-              "relationToPublished": "different"
-            }
-          ]
-        },
-        {
-          "catalogId": "bl4ckh4nd-grand-theft-auto-liberty-city-stories-slus-21423-20260728",
-          "sourceArtifact": "GTA Liberty City Stories.7z",
-          "sourceSha256": "BA7CCB4857B48867F7F57A31B5CBB5E3AB27991DB2DDC9FE55B86AB9A2FDF886",
-          "assetName": "grand-theft-auto-liberty-city-stories-bl4ckh4nd.zip",
-          "normalizedSha256": "3480B4E82EBE3691594924856677E6A9B8871901EF73C9C34B3383A053300CBD",
-          "manifestSha256": "ECBF11EC335E65647907FF12E2212CCFEBC35EFC47A71D2173F237BAFADCA616",
-          "contentSetSha256": "A83975DDF5E6A5C2B0A8DD31C796C14DBD7A21134F4BBA9474A9A4016B37ABF8",
-          "comparedAgainst": [
-            "bl4ckh4nd-gta-liberty-city-stories-slus-21423-20260722",
-            "mentraze-gta-lcs-hq-hud-slus-21423-emucorex1"
-          ],
-          "sourceVariantEvidence": [
-            {
-              "label": "Content-hash-distinct variant compared with published serial matches: bl4ckh4nd-gta-liberty-city-stories-slus-21423-20260722, mentraze-gta-lcs-hq-hud-slus-21423-emucorex1",
-              "sourceUrl": "https://www.mediafire.com/file_premium/wxzaxcdabzw6zjy/GTA_Liberty_City_Stories.7z/file",
-              "manifestSha256": "ECBF11EC335E65647907FF12E2212CCFEBC35EFC47A71D2173F237BAFADCA616",
-              "contentSetSha256": "A83975DDF5E6A5C2B0A8DD31C796C14DBD7A21134F4BBA9474A9A4016B37ABF8",
               "relationToPublished": "different"
             }
           ]
@@ -3781,16 +3675,6 @@
           "comparedAgainst": []
         },
         {
-          "catalogId": "texture-pack-credited-to-c0meg3ts0me-by-the-curated-pcsx2-hd-texture-project-list-original-archive-filename-ico-hd-remaster-community-archive-scus-97113-20260728",
-          "sourceArtifact": "Ico (USA) [SCUS-97113] HD Remaster.rar",
-          "sourceSha256": "FA73DFA94E390CE4356CCFAD2392C0B9192C739EA429B1BF4E0E95080138AB42",
-          "assetName": "ia-ico-scus-97113.zip",
-          "normalizedSha256": "569935EF94E9A53EDD3D7518300B2DBBB71DE48C8F527E0EDBF7BF080CE93E61",
-          "manifestSha256": "C8578FF5AB3A5265ED2DC26ACFC6BC65460DE8C79C1ECCCDCAD973C088EE3DD7",
-          "contentSetSha256": "F61954E16CD8C26B0AB29668890FF5B527D698FB3A53E325000B552D98292B6C",
-          "comparedAgainst": []
-        },
-        {
           "catalogId": "texture-pack-credited-to-mvp899-by-the-curated-pcsx2-hd-texture-project-list-original-archive-filename-indiana-jones-and-the-emperor-s-tomb-hd-remaster-community-archive-slus-20508-20260728",
           "sourceArtifact": "Indiana Jones and the Emperor's Tomb (USA) [SLUS-20508] HD Remaster.rar",
           "sourceSha256": "1CF67EB2C0E0B3316FA2EE1782F3FB47CB4860773B6929564B2857DEBDB3640F",
@@ -4076,20 +3960,6 @@
           "comparedAgainst": []
         },
         {
-          "catalogId": "texture-pack-credited-to-mvp899-by-the-curated-pcsx2-hd-texture-project-list-original-archive-filename-mortal-kombat-armageddon-premium-edition-hd-remaster-community-archive-slus-21543-20260728",
-          "sourceArtifact": "Mortal Kombat Armageddon Premium Edition (USA) [SLUS-21543] HD Remaster.rar",
-          "sourceSha256": "6DD51C35B5EB7BBA575E39DCC8959F7024D2A661827B4B525B4EFC03E1655BD1",
-          "assetName": "ia-mortal-kombat-armageddon-premium-edition-slus-21543.zip",
-          "assetParts": [
-            "ia-mortal-kombat-armageddon-premium-edition-slus-21543.zip.part001",
-            "ia-mortal-kombat-armageddon-premium-edition-slus-21543.zip.part002"
-          ],
-          "normalizedSha256": "754478967ED591A1B3D42794E0466D332851C7F067EFD84BE1A4E6E1C07D3480",
-          "manifestSha256": "ED3842D75986E7E294DECC206E8D9FC3ADEABCBEF65BA1FAF28D7FACD87CAF69",
-          "contentSetSha256": "DDC11364EA2DC1ABEDC7D9B5E019298582844E429D4D17E4B677D90224E3948B",
-          "comparedAgainst": []
-        },
-        {
           "catalogId": "texture-pack-credited-to-mvp899-by-the-curated-pcsx2-hd-texture-project-list-original-archive-filename-mortal-kombat-deception-hd-remaster-community-archive-slus-20881-20260728",
           "sourceArtifact": "Mortal Kombat Deception (USA) [SLUS-20881] HD Remaster.rar",
           "sourceSha256": "D974AE19C1CA0B3BB2CB669A8244B633B5EBADFED3FF9200114CBBABF29F4A93",
@@ -4133,28 +4003,6 @@
           "manifestSha256": "D6CEB8C3AFFF3A0B085C85EC9020D1A04D2121C8B8ADC92287360E897CD55DEA",
           "contentSetSha256": "54FBA2D06444F3F64C8C58A0C94F870421A1D96AA6E5E141A2AAD9349A3BAB16",
           "comparedAgainst": []
-        },
-        {
-          "catalogId": "texture-pack-credited-to-bl4ckh4nd-by-the-curated-pcsx2-hd-texture-project-list-original-archive-filename-need-for-speed-most-wanted-hd-remaster-community-archive-slus-21267-20260728",
-          "sourceArtifact": "Need for Speed Most Wanted (USA) [SLUS-21267] HD Remaster.rar",
-          "sourceSha256": "847DDCDE0B2F10FD3CCCA17728D0638E0D18DE75A4DE89A70D70094568EA5B21",
-          "assetName": "ia-need-for-speed-most-wanted-slus-21267.zip",
-          "normalizedSha256": "1F1645AC59B7D6E609C3337FA4A981CF516E41DE171B525707D65F372EE5C659",
-          "manifestSha256": "36A45FD87F587D7CD5672EDA1FAF78C7A65C96B2332120BC748BCF70075F6953",
-          "contentSetSha256": "F62E9C16AAF0DF529D22FA5ED27B78C7370D177A22F571AB8A0429438BCBEADD",
-          "comparedAgainst": [
-            "bl4ckh4nd-nfs-most-wanted-black-edition-slus-21351-20260722",
-            "sombershroud-nfs-most-wanted-black-edition-slus-21351"
-          ],
-          "sourceVariantEvidence": [
-            {
-              "label": "Content-hash-distinct variant compared with published serial matches: bl4ckh4nd-nfs-most-wanted-black-edition-slus-21351-20260722, sombershroud-nfs-most-wanted-black-edition-slus-21351",
-              "sourceUrl": "https://archive.org/details/pcsx2-hd-texture-packs",
-              "manifestSha256": "36A45FD87F587D7CD5672EDA1FAF78C7A65C96B2332120BC748BCF70075F6953",
-              "contentSetSha256": "F62E9C16AAF0DF529D22FA5ED27B78C7370D177A22F571AB8A0429438BCBEADD",
-              "relationToPublished": "different"
-            }
-          ]
         },
         {
           "catalogId": "texture-pack-credited-to-curse-arms-by-the-curated-pcsx2-hd-texture-project-list-original-archive-filename-nightshade-hd-remaster-community-archive-slus-20810-20260728",
@@ -4707,16 +4555,6 @@
           "comparedAgainst": []
         },
         {
-          "catalogId": "original-texture-creator-is-not-identified-in-the-public-mirror-preserved-by-the-pcsx2-hd-texture-packs-community-archive-tmnt-hd-remaster-community-archive-slus-21595-20260728",
-          "sourceArtifact": "TMNT (USA) [SLUS-21595] HD Remaster.rar",
-          "sourceSha256": "B39E7282B479DE92A38CABAD1741B170A1BBA57E86F8918C750022E1F6D838FF",
-          "assetName": "ia-tmnt-slus-21595.zip",
-          "normalizedSha256": "0FD20D95E113376082A6D866F3B749241A6CB0EE6ECA05F8CB20A6FBDF155EEF",
-          "manifestSha256": "EDD6FB952BC3BD04C56E028714301FCCD5CD25875E69517CB214A52C22037561",
-          "contentSetSha256": "FC4B2A607EA97DBB707CBDE229E91FADC4C2126CFA7C8A29470105ED063CE37C",
-          "comparedAgainst": []
-        },
-        {
           "catalogId": "texture-pack-credited-to-bl4ckh4nd-by-the-curated-pcsx2-hd-texture-project-list-original-archive-filename-tom-clancy-s-splinter-cell-chaos-theory-hd-remaster-community-archive-slus-21137-20260728",
           "sourceArtifact": "Tom Clancy's Splinter Cell Chaos Theory (USA) [SLUS-21137] HD Remaster.rar",
           "sourceSha256": "48724CE05EFB0CE33955359CC108084B256AE8B9600C9B6FB2BB8E6758D64E49",
@@ -4964,27 +4802,6 @@
           "comparedAgainst": []
         },
         {
-          "catalogId": "bl4ckh4nd-jak-and-daxter-the-lost-frontier-scus-97558-20260728",
-          "sourceArtifact": "Jak The Lost Frontier.7z",
-          "sourceSha256": "60728B13CE04F31E703A7860E2C1C243ACFE0927C54872E1847301C174137E8C",
-          "assetName": "jak-and-daxter-the-lost-frontier-bl4ckh4nd.zip",
-          "normalizedSha256": "18F324C4302DE3F77480A94124EFE9AF4E484DD6FC70A9D5E33D86F716DD5C19",
-          "manifestSha256": "87FFBED35E4486A9ECB6498996AF04C73BAA573C809B92827F613578B3B271BB",
-          "contentSetSha256": "C0002579A64E0B5E09B6BF32A1ADFAF97270BEBD71B98C4C8946FE4DD1945B2F",
-          "comparedAgainst": [
-            "bl4ckh4nd-jak-lost-frontier-scus-97558-20260722"
-          ],
-          "sourceVariantEvidence": [
-            {
-              "label": "Content-hash-distinct variant compared with published serial matches: bl4ckh4nd-jak-lost-frontier-scus-97558-20260722",
-              "sourceUrl": "https://www.mediafire.com/file_premium/pjq9f8v23mf1yt4/Jak_The_Lost_Frontier.7z/file",
-              "manifestSha256": "87FFBED35E4486A9ECB6498996AF04C73BAA573C809B92827F613578B3B271BB",
-              "contentSetSha256": "C0002579A64E0B5E09B6BF32A1ADFAF97270BEBD71B98C4C8946FE4DD1945B2F",
-              "relationToPublished": "different"
-            }
-          ]
-        },
-        {
           "catalogId": "bl4ckh4nd-kill-switch-slus-20706-20260728",
           "sourceArtifact": "Kill Switch.7z",
           "sourceSha256": "539CEABD91100399011B522DC974DF99F090A683115D4D5ADA2A2303C0C432F1",
@@ -5131,27 +4948,6 @@
           "comparedAgainst": []
         },
         {
-          "catalogId": "bl4ckh4nd-mortal-kombat-shaolin-monks-slus-21087-20260728",
-          "sourceArtifact": "Mortal Kombat Shaolin Monks.7z",
-          "sourceSha256": "6BDB0D66013FFCE0C5095E529CDF5D9BE2EB14437458AB609E108DBDD735DF00",
-          "assetName": "mortal-kombat-shaolin-monks-bl4ckh4nd.zip",
-          "normalizedSha256": "DF6A87671F4335B43205766DAA102E56CBC5111FAE2D8A26539D8D0EBA5952BD",
-          "manifestSha256": "AA6B85910EE6BEF40E46F22B097ADAA98042383DB2BFAFE4DD82C43E0A2555FB",
-          "contentSetSha256": "5F69C0B9C59A3845B619B76B87D021373AA64711125B0F0EC05C740480769F6F",
-          "comparedAgainst": [
-            "bl4ckh4nd-mk-shaolin-monks-slus-21087-20240327"
-          ],
-          "sourceVariantEvidence": [
-            {
-              "label": "Content-hash-distinct variant compared with published serial matches: bl4ckh4nd-mk-shaolin-monks-slus-21087-20240327",
-              "sourceUrl": "https://www.mediafire.com/file_premium/tey74sbkhb124si/Mortal_Kombat_Shaolin_Monks.7z/file",
-              "manifestSha256": "AA6B85910EE6BEF40E46F22B097ADAA98042383DB2BFAFE4DD82C43E0A2555FB",
-              "contentSetSha256": "5F69C0B9C59A3845B619B76B87D021373AA64711125B0F0EC05C740480769F6F",
-              "relationToPublished": "different"
-            }
-          ]
-        },
-        {
           "catalogId": "sal9im-naruto-ultimate-ninja-3-slus-21727-20260728",
           "sourceArtifact": "Naruto Ultimate Ninja 3.rar",
           "sourceSha256": "1547752545A62102855C1E5B4C6ED89F32CBC41425475BC419464C34AB38C8B6",
@@ -5189,27 +4985,6 @@
               "sourceUrl": "https://gbatemp.net/threads/need-for-speed-hot-pursuit-2-ps2-hd-textures-remaster.658013/#post-10452074",
               "manifestSha256": "014E23DF82D190D3DA3BD77B9212DDC27E59CA4C6766C6B380B7E89B22D51B36",
               "contentSetSha256": "53CA46C7CB9AE1E578C4B516B1970437D9232D797C9319473A14636497150261",
-              "relationToPublished": "different"
-            }
-          ]
-        },
-        {
-          "catalogId": "bl4ckh4nd-need-for-speed-prostreet-slus-21658-20260728",
-          "sourceArtifact": "Need for Speed Pro Street.7z",
-          "sourceSha256": "D116AFCE5160A60EEAF9DD03EC499000E31B661A06FA6726082749BD17A8C34C",
-          "assetName": "need-for-speed-prostreet-bl4ckh4nd.zip",
-          "normalizedSha256": "39E1E450FF9C4F425C5CDDBFF3CA588AAF5B8C9E9F7A02E52391DDDD0F26D839",
-          "manifestSha256": "1CA1AEC508B88B82AFBE47F79259FBF2BCD781106A711BCD33EF21FAE935744C",
-          "contentSetSha256": "22F522B3373CC32DB34EA1142C7E5ED38CAB37D3ED90339DFC751C61A67BAEAD",
-          "comparedAgainst": [
-            "bl4ckh4nd-nfs-prostreet-slus-21658-20240325"
-          ],
-          "sourceVariantEvidence": [
-            {
-              "label": "Content-hash-distinct variant compared with published serial matches: bl4ckh4nd-nfs-prostreet-slus-21658-20240325",
-              "sourceUrl": "https://www.mediafire.com/file_premium/jiybrac9vqpap5z/Need_for_Speed_Pro_Street.7z/file",
-              "manifestSha256": "1CA1AEC508B88B82AFBE47F79259FBF2BCD781106A711BCD33EF21FAE935744C",
-              "contentSetSha256": "22F522B3373CC32DB34EA1142C7E5ED38CAB37D3ED90339DFC751C61A67BAEAD",
               "relationToPublished": "different"
             }
           ]
@@ -5409,48 +5184,6 @@
           "comparedAgainst": []
         },
         {
-          "catalogId": "bl4ckh4nd-sly-2-band-of-thieves-scus-97316-20260728",
-          "sourceArtifact": "Sly 2 Band of Thieves.7z",
-          "sourceSha256": "330014EEE7998927A81A1DA8145B33264A6226989F3A848C73F3AFE806E51F87",
-          "assetName": "sly-2-band-of-thieves-bl4ckh4nd.zip",
-          "normalizedSha256": "CB783A9688B199A6F087A3BA21F92A9B96A97DD19555FE8B2613D7DBBA701290",
-          "manifestSha256": "88B698E329696BC98AF2C715C8362CD4920DD85768773C7088C49F425D13A6FA",
-          "contentSetSha256": "5B8D643090F30B9C4B9D6A342CB172EA94DD1F7D3B741E556FDEBA1C20C14785",
-          "comparedAgainst": [
-            "bl4ckh4nd-sly-2-scus-97316-20260722"
-          ],
-          "sourceVariantEvidence": [
-            {
-              "label": "Content-hash-distinct variant compared with published serial matches: bl4ckh4nd-sly-2-scus-97316-20260722",
-              "sourceUrl": "https://www.mediafire.com/file_premium/gkpd0g414bo629p/Sly_2_Band_of_Thieves.7z/file",
-              "manifestSha256": "88B698E329696BC98AF2C715C8362CD4920DD85768773C7088C49F425D13A6FA",
-              "contentSetSha256": "5B8D643090F30B9C4B9D6A342CB172EA94DD1F7D3B741E556FDEBA1C20C14785",
-              "relationToPublished": "different"
-            }
-          ]
-        },
-        {
-          "catalogId": "bl4ckh4nd-sly-3-honor-among-thieves-scus-97464-20260728",
-          "sourceArtifact": "Sly 3 Honor Among Thieves.7z",
-          "sourceSha256": "465DF77B0AA97829CB60564962D0CFFAA26C7B5B4F489B050F271B3731F2B9B8",
-          "assetName": "sly-3-honor-among-thieves-bl4ckh4nd.zip",
-          "normalizedSha256": "B296940639BA1292A8F26D7C491F1505FB54DFB6BB2931C9D7484827AF7AF4E0",
-          "manifestSha256": "6C38DEA59BE3661690E230AF5D08D971B40D26E9BA4420694A88C0BAAF4C4BE2",
-          "contentSetSha256": "ECCEB78C1834E004291B9DC45CA75A6519A82AADC8B1D82DBE671D27942017F3",
-          "comparedAgainst": [
-            "bl4ckh4nd-sly-3-scus-97464-20260722"
-          ],
-          "sourceVariantEvidence": [
-            {
-              "label": "Content-hash-distinct variant compared with published serial matches: bl4ckh4nd-sly-3-scus-97464-20260722",
-              "sourceUrl": "https://www.mediafire.com/file_premium/e6dzd2xwaca28i0/Sly_3_Honor_Among_Thieves.7z/file",
-              "manifestSha256": "6C38DEA59BE3661690E230AF5D08D971B40D26E9BA4420694A88C0BAAF4C4BE2",
-              "contentSetSha256": "ECCEB78C1834E004291B9DC45CA75A6519A82AADC8B1D82DBE671D27942017F3",
-              "relationToPublished": "different"
-            }
-          ]
-        },
-        {
           "catalogId": "bl4ckh4nd-sly-cooper-and-the-thievius-raccoonus-scus-97198-20260728",
           "sourceArtifact": "Sly Cooper.7z",
           "sourceSha256": "B2033876E5B46EA0A8437827CB3CE09E962FD833145F95425C67DF3176A2F5D2",
@@ -5474,27 +5207,6 @@
           "manifestSha256": "91607F88B8C1C1BC17DFECFBD146525DF47ED921E0E524E6C3912F6148F2A470",
           "contentSetSha256": "D89D9A561DB1E4DA6D83B56D9E9B083DB205DA546CE354E69DAEEAC0D1B53C75",
           "comparedAgainst": []
-        },
-        {
-          "catalogId": "bl4ckh4nd-spyro-enter-the-dragonfly-slus-20315-20260728",
-          "sourceArtifact": "Spyro Enter the Dragonfly.7z",
-          "sourceSha256": "9D4E2057B5486EEBCE31D19746B1D0C070FB45B3CE2585869619D820068EB1A9",
-          "assetName": "spyro-enter-the-dragonfly-bl4ckh4nd.zip",
-          "normalizedSha256": "FF1640D5BC6997D94830275E1E4B4C50CA6A9B99A06ABCB6510DD13C34748FF4",
-          "manifestSha256": "8437BA14685AA9ED01812D47E829C93320BD7566E1D079F4F6E9C34BC2CB195E",
-          "contentSetSha256": "BD13AC12E0CB815CC6F0BDEA290A47E9813C5921096CAEF2D41E74B53A48DC04",
-          "comparedAgainst": [
-            "bl4ckh4nd-spyro-enter-the-dragonfly-slus-20315-20221202"
-          ],
-          "sourceVariantEvidence": [
-            {
-              "label": "Content-hash-distinct variant compared with published serial matches: bl4ckh4nd-spyro-enter-the-dragonfly-slus-20315-20221202",
-              "sourceUrl": "https://www.mediafire.com/file_premium/ly59haevdd34z8q/Spyro_Enter_the_Dragonfly.7z/file",
-              "manifestSha256": "8437BA14685AA9ED01812D47E829C93320BD7566E1D079F4F6E9C34BC2CB195E",
-              "contentSetSha256": "BD13AC12E0CB815CC6F0BDEA290A47E9813C5921096CAEF2D41E74B53A48DC04",
-              "relationToPublished": "different"
-            }
-          ]
         },
         {
           "catalogId": "sombershroud-ssx-tricky-slus-20326-20260728",
@@ -5550,27 +5262,6 @@
           "manifestSha256": "6EA2764BF17D9D851DCEE0988DBE0F241F576DCA831E2ED97E959EEA5D550599",
           "contentSetSha256": "D4570D02BAF8E8B9204FF21499C1E03C7751BCA90883393854E6BD57A5428210",
           "comparedAgainst": []
-        },
-        {
-          "catalogId": "sombertwilight-super-dragon-ball-z-slus-21442-20260728",
-          "sourceArtifact": "SLUS-21442.7z",
-          "sourceSha256": "4BBCF5BBF88DF1C5CF03FA56D4909E0F09E202EEEA687AE2890AEC332FD9A84A",
-          "assetName": "super-dragon-ball-z-sombertwilight-m1bqm0.zip",
-          "normalizedSha256": "A76FA3A96D49CC2EC6BF53D5322EA6C6BED127941320241225CB9F287D36ED23",
-          "manifestSha256": "32D3CAFC5CE37C1BB0C2B96CDDE6E2241C72552D2DBA0321942CADAE50CD0895",
-          "contentSetSha256": "ABAD87561A12E2F4310BC999DB1385B8C46C6118C841DD444EB7B06B0B122311",
-          "comparedAgainst": [
-            "sombertwilight-super-dragon-ball-z-slus-21442-20260722"
-          ],
-          "sourceVariantEvidence": [
-            {
-              "label": "Content-hash-distinct variant compared with published serial matches: sombertwilight-super-dragon-ball-z-slus-21442-20260722",
-              "sourceUrl": "https://gbatemp.net/threads/super-dragon-ball-z-hd-textures.659583",
-              "manifestSha256": "32D3CAFC5CE37C1BB0C2B96CDDE6E2241C72552D2DBA0321942CADAE50CD0895",
-              "contentSetSha256": "ABAD87561A12E2F4310BC999DB1385B8C46C6118C841DD444EB7B06B0B122311",
-              "relationToPublished": "different"
-            }
-          ]
         },
         {
           "catalogId": "panda-venom-tales-of-legendia-slus-21201-20260728",
@@ -5674,27 +5365,6 @@
           ]
         },
         {
-          "catalogId": "bl4ckh4nd-the-simpsons-game-slus-21665-20260728",
-          "sourceArtifact": "The Simpsons Game.7z",
-          "sourceSha256": "A8A1E9B0023092C5DFA153A1C9C3E10083ACDE7AB4139B780F0290D9DE9FB1DD",
-          "assetName": "the-simpsons-game-bl4ckh4nd.zip",
-          "normalizedSha256": "ADE1F2BD880A5651F5A0D11178F4B690C74E4B10A12BC8A44B612D4C54A2CCFA",
-          "manifestSha256": "695A7769B8BD696DAF84F7ED96C038DB847E86A69A61830BFD57447FD59B9131",
-          "contentSetSha256": "EB800FC8F0006CDAEE604001B74053542E14422AFD7B1CB7788E1B136353F7FD",
-          "comparedAgainst": [
-            "bl4ckh4nd-the-simpsons-game-slus-21665-20260722"
-          ],
-          "sourceVariantEvidence": [
-            {
-              "label": "Content-hash-distinct variant compared with published serial matches: bl4ckh4nd-the-simpsons-game-slus-21665-20260722",
-              "sourceUrl": "https://www.mediafire.com/file_premium/giykzb4zriuovko/The_Simpsons_Game.7z/file",
-              "manifestSha256": "695A7769B8BD696DAF84F7ED96C038DB847E86A69A61830BFD57447FD59B9131",
-              "contentSetSha256": "EB800FC8F0006CDAEE604001B74053542E14422AFD7B1CB7788E1B136353F7FD",
-              "relationToPublished": "different"
-            }
-          ]
-        },
-        {
           "catalogId": "bl4ckh4nd-timesplitters-slus-20090-20260728",
           "sourceArtifact": "Timesplitters.7z",
           "sourceSha256": "3BD8C85F0E69CC80BEA90FC29F01792724D4CFF0866062F2F352571630F30BC2",
@@ -5752,27 +5422,6 @@
           "manifestSha256": "BD2DF6BCCE9238C3D0922982BB7F6D3FBDF08AC6A7C7E5D1BD3699FA0C365C70",
           "contentSetSha256": "D3A688282AF9CC9730F701C7A60728349A7F05C5C78C230C08125EA3A5F18CED",
           "comparedAgainst": []
-        },
-        {
-          "catalogId": "bl4ckh4nd-wwf-smackdown-just-bring-it-slus-20316-20260728",
-          "sourceArtifact": "WWF Smackdown Just Bring It!.7z",
-          "sourceSha256": "1BE314E6DB0CEEE44AC408A818D0FB1715DBC00467FCC4E28096C259E4179C15",
-          "assetName": "wwf-smackdown-just-bring-it-bl4ckh4nd.zip",
-          "normalizedSha256": "EA13D7D8CA9266E9E1963783CDA3814C34E165AEDC9DF7B70FC8A44E956572B3",
-          "manifestSha256": "24E971B17F7DC6B95E52428121372B6DC3CD91EF645090C6092FDEDDFA0BAD1B",
-          "contentSetSha256": "0301775DE21A8CA555A28525FE79BE5E0ED4652E180CA32C71DB3319AB0EA719",
-          "comparedAgainst": [
-            "bl4ckh4nd-wwf-just-bring-it-slus-20316-20260722"
-          ],
-          "sourceVariantEvidence": [
-            {
-              "label": "Content-hash-distinct variant compared with published serial matches: bl4ckh4nd-wwf-just-bring-it-slus-20316-20260722",
-              "sourceUrl": "https://www.mediafire.com/file_premium/oa9e4lkmp2ni42j/WWF_Smackdown_Just_Bring_It%2521.7z/file",
-              "manifestSha256": "24E971B17F7DC6B95E52428121372B6DC3CD91EF645090C6092FDEDDFA0BAD1B",
-              "contentSetSha256": "0301775DE21A8CA555A28525FE79BE5E0ED4652E180CA32C71DB3319AB0EA719",
-              "relationToPublished": "different"
-            }
-          ]
         },
         {
           "catalogId": "sombertwilight-dynasty-warriors-5-empires-slus-21398-20260728",
@@ -5977,96 +5626,6 @@
           "comparedAgainst": []
         },
         {
-          "catalogId": "pcsx2-hd-texture-packs-community-archive-spider-man-2-hd-remaster-community-archive-variant-slus-20776-20260912",
-          "sourceArtifact": "Spider-Man 2 (USA) [SLUS-20776] HD Remaster.rar",
-          "sourceSha256": "1AD6CC81FF4FF55FEB0AEA75943F0919C201144B4C8D9463FD52C0ECF1C555FF",
-          "assetName": "iav-spider-man-2-slus-20776.zip",
-          "normalizedSha256": "0AC90D6FF43D703CFFAD055DE55317CDD7D0E973CAF26DAD4822789D2E323D54",
-          "manifestSha256": "D5C909949E5DAF4D827DFC1EBDB74D5FFACD8A785B6084FB0C0A07C579D20BFB",
-          "contentSetSha256": "88F403B2BA8315C6A6C6F3F1547ADAC3E3AFB77A30540CB070E080EBF9414094",
-          "comparedAgainst": [
-            "panda-venom-spider-man-2-ui-font-slus-20776-20260722"
-          ],
-          "sourceVariantEvidence": [
-            {
-              "label": "Content-hash-distinct variant compared with published serial matches: panda-venom-spider-man-2-ui-font-slus-20776-20260722",
-              "sourceUrl": "https://archive.org/details/pcsx2-hd-texture-packs",
-              "manifestSha256": "D5C909949E5DAF4D827DFC1EBDB74D5FFACD8A785B6084FB0C0A07C579D20BFB",
-              "contentSetSha256": "88F403B2BA8315C6A6C6F3F1547ADAC3E3AFB77A30540CB070E080EBF9414094",
-              "relationToPublished": "different"
-            }
-          ]
-        },
-        {
-          "catalogId": "pcsx2-hd-texture-packs-community-archive-mortal-kombat-deadly-alliance-hd-remaster-community-archive-variant-slus-20423-20260912",
-          "sourceArtifact": "Mortal Kombat Deadly Alliance (USA) [SLUS-21087] HD Remaster.rar",
-          "sourceSha256": "03F2EB1D438AC4E13BC5969F548B39D9B751EBCCE5BCCF2EB3AC38A0C85DA741",
-          "assetName": "iav-mortal-kombat-deadly-alliance-slus-21087.zip",
-          "normalizedSha256": "A9E586AB8D95F01AAF0C9301870693CC5F0E21120ED548205B9CD428234F6653",
-          "manifestSha256": "5837C078B7FA985F6F45C605FEDDF7CB72650515BEF524E8625A4F91D1AEEC10",
-          "contentSetSha256": "32C1DE28FEEC62F52EE92F2ED2014E73B8132B81486D04676CAB6A8A68F5D23E",
-          "comparedAgainst": [
-            "bl4ckh4nd-mk-shaolin-monks-slus-21087-20240327",
-            "bl4ckh4nd-mortal-kombat-deadly-alliance-slus-20423-20260728",
-            "bl4ckh4nd-mortal-kombat-shaolin-monks-slus-21087-20260728"
-          ],
-          "sourceVariantEvidence": [
-            {
-              "label": "Content-hash-distinct variant compared with published serial matches: bl4ckh4nd-mk-shaolin-monks-slus-21087-20240327, bl4ckh4nd-mortal-kombat-deadly-alliance-slus-20423-20260728, bl4ckh4nd-mortal-kombat-shaolin-monks-slus-21087-20260728",
-              "sourceUrl": "https://archive.org/details/pcsx2-hd-texture-packs",
-              "manifestSha256": "5837C078B7FA985F6F45C605FEDDF7CB72650515BEF524E8625A4F91D1AEEC10",
-              "contentSetSha256": "32C1DE28FEEC62F52EE92F2ED2014E73B8132B81486D04676CAB6A8A68F5D23E",
-              "relationToPublished": "different"
-            }
-          ]
-        },
-        {
-          "catalogId": "pcsx2-hd-texture-packs-community-archive-bloody-roar-4-hd-remaster-community-archive-variant-slus-20795-20260912",
-          "sourceArtifact": "Bloody Roar 4 (USA) [SLUS-20795] HD Remaster.rar",
-          "sourceSha256": "AAEACB7CB82177A01417B1DCDC0DD1B2249C355AAF23C880B52736FD21AC2390",
-          "assetName": "iav-bloody-roar-4-slus-20795.zip",
-          "normalizedSha256": "57A6629C417FB2D2CBAA89FD6DF45BD73AC9C0B8194DFA82ACA2B019AF24448E",
-          "manifestSha256": "E80AC8A400C7D35D119213BE9DC81D9570A9AAC8BA56CAB61C0100D7B4B48598",
-          "contentSetSha256": "DFEB5FC52B37226524623B3D280A847CF9FDB6E86E7D826B3BF7DB0B08495CCA",
-          "comparedAgainst": [
-            "meskh4h4-bloody-roar-4-dds-slus-20795-v1",
-            "meskh4h4-bloody-roar-4-dds-vivid-slus-20795-v1",
-            "meskh4h4-bloody-roar-4-png-slus-20795-v1",
-            "meskh4h4-bloody-roar-4-png-vivid-slus-20795-v1",
-            "panda-venom-bloody-roar-4-20260722"
-          ],
-          "sourceVariantEvidence": [
-            {
-              "label": "Content-hash-distinct variant compared with published serial matches: meskh4h4-bloody-roar-4-dds-slus-20795-v1, meskh4h4-bloody-roar-4-dds-vivid-slus-20795-v1, meskh4h4-bloody-roar-4-png-slus-20795-v1, meskh4h4-bloody-roar-4-png-vivid-slus-20795-v1, panda-venom-bloody-roar-4-20260722",
-              "sourceUrl": "https://archive.org/details/pcsx2-hd-texture-packs",
-              "manifestSha256": "E80AC8A400C7D35D119213BE9DC81D9570A9AAC8BA56CAB61C0100D7B4B48598",
-              "contentSetSha256": "DFEB5FC52B37226524623B3D280A847CF9FDB6E86E7D826B3BF7DB0B08495CCA",
-              "relationToPublished": "different"
-            }
-          ]
-        },
-        {
-          "catalogId": "pcsx2-hd-texture-packs-community-archive-twisted-metal-black-hd-remaster-community-archive-variant-scus-97101-20260912",
-          "sourceArtifact": "Twisted Metal Black (USA) [SCUS-97101] HD Remaster.rar",
-          "sourceSha256": "0B6FF1EBE30B7F16F3CCCE492C4364A860C9E7E3FE0B134AF5AF6538F86266F6",
-          "assetName": "iav-twisted-metal-black-scus-97101.zip",
-          "normalizedSha256": "43E1CD301D55C167620E04FC819FE4C763506494FB904B4BC5E2767083AE9774",
-          "manifestSha256": "9B082764884057AC6155A11E067E4EE35488B4EEE1C65E13B3BCBBF479836164",
-          "contentSetSha256": "394C3D70CA0FF455A862839079E2DFFF26BE8FAF21450EC7678BFC9CC256E280",
-          "comparedAgainst": [
-            "xxtherockoxx-twisted-metal-black-scus-97101-20260722"
-          ],
-          "sourceVariantEvidence": [
-            {
-              "label": "Content-hash-distinct variant compared with published serial matches: xxtherockoxx-twisted-metal-black-scus-97101-20260722",
-              "sourceUrl": "https://archive.org/details/pcsx2-hd-texture-packs",
-              "manifestSha256": "9B082764884057AC6155A11E067E4EE35488B4EEE1C65E13B3BCBBF479836164",
-              "contentSetSha256": "394C3D70CA0FF455A862839079E2DFFF26BE8FAF21450EC7678BFC9CC256E280",
-              "relationToPublished": "different"
-            }
-          ]
-        },
-        {
           "catalogId": "pcsx2-hd-texture-packs-community-archive-motorstorm-arctic-edge-hd-remaster-community-archive-variant-scus-97654-20260912",
           "sourceArtifact": "MotorStorm Arctic Edge (USA) [SCUS-97654] HD Remaster.rar",
           "sourceSha256": "FB69EA91E636C4ED885ADF84193FCE19BB981E53F26434E0E71CE1DEDE6C2CB1",
@@ -6130,27 +5689,6 @@
           ]
         },
         {
-          "catalogId": "pcsx2-hd-texture-packs-community-archive-drakan-the-ancients-gates-hd-remaster-community-archive-variant-scus-97128-20260912",
-          "sourceArtifact": "Drakan The Ancients' Gates (USA) [SCUS-97128] HD Remaster.rar",
-          "sourceSha256": "BB553F5A36C431384C83DAACAFF420939D62A0F5096F4EDA1A09503A85C4BD47",
-          "assetName": "iav-drakan-the-ancients-gates-scus-97128.zip",
-          "normalizedSha256": "323926AD28D4876E7B2FC0CAFDBDCEFEF9D81A4F734A6AFABB1CCA0F93C6AFE9",
-          "manifestSha256": "086686D9BA6B528DB66B80B3BAE5AC221DB383B0F72C06A3A4144279777F5A47",
-          "contentSetSha256": "C84E9797BF9E05B20B8F7F1771DCB35D19FE8C2A6CF6ED22BA100761358C5520",
-          "comparedAgainst": [
-            "sombertwilight-drakan-ancients-gates-scus-97128-20260727"
-          ],
-          "sourceVariantEvidence": [
-            {
-              "label": "Content-hash-distinct variant compared with published serial matches: sombertwilight-drakan-ancients-gates-scus-97128-20260727",
-              "sourceUrl": "https://archive.org/details/pcsx2-hd-texture-packs",
-              "manifestSha256": "086686D9BA6B528DB66B80B3BAE5AC221DB383B0F72C06A3A4144279777F5A47",
-              "contentSetSha256": "C84E9797BF9E05B20B8F7F1771DCB35D19FE8C2A6CF6ED22BA100761358C5520",
-              "relationToPublished": "different"
-            }
-          ]
-        },
-        {
           "catalogId": "pcsx2-hd-texture-packs-community-archive-gauntlet-seven-sorrows-hd-remaster-community-archive-variant-slus-21077-20260912",
           "sourceArtifact": "Gauntlet Seven Sorrows (USA) [SLUS-21077] HD Remaster.rar",
           "sourceSha256": "75B67902E482AD3A816AD06093B7DBA23C96086CA7F307E4A36C361D0B955C49",
@@ -6167,27 +5705,6 @@
               "sourceUrl": "https://archive.org/details/pcsx2-hd-texture-packs",
               "manifestSha256": "1BD38D2870FFAE619E1339D2C049397D6665A1F0CA7FD52489FC8601BB9CD4F5",
               "contentSetSha256": "193564D20126E97FFE7C2DF9A8945DF6D1D6617642BDF5F9A70BDBB70FFE0A5B",
-              "relationToPublished": "different"
-            }
-          ]
-        },
-        {
-          "catalogId": "pcsx2-hd-texture-packs-community-archive-star-wars-episode-iii-revenge-of-the-sith-hd-remaster-community-archive-variant-slus-21143-20260912",
-          "sourceArtifact": "Star Wars Episode III Revenge of the Sith (USA) [SLUS-21143] HD Remaster.rar",
-          "sourceSha256": "1A5836F1134A46476145CAD95037F9AD9D31C920D3A850D01FE88F7F1616E6AC",
-          "assetName": "iav-star-wars-episode-iii-revenge-of-the-sith-slus-21143.zip",
-          "normalizedSha256": "D693996BD338B7A60C1E773A64B0EDAF6618DFA418677F5B23E0B719FAA28BF4",
-          "manifestSha256": "F35D003A5329FE2C85EEA0D335342474A2E6B79FB0D08AEC6A8BD58E5DB9F8E9",
-          "contentSetSha256": "B89FBFE0391E706AA1C53108672F61F6FDA6A529B2092C3E9D5932C2ECF28F0D",
-          "comparedAgainst": [
-            "panda-venom-star-wars-episode-iii-20260722"
-          ],
-          "sourceVariantEvidence": [
-            {
-              "label": "Content-hash-distinct variant compared with published serial matches: panda-venom-star-wars-episode-iii-20260722",
-              "sourceUrl": "https://archive.org/details/pcsx2-hd-texture-packs",
-              "manifestSha256": "F35D003A5329FE2C85EEA0D335342474A2E6B79FB0D08AEC6A8BD58E5DB9F8E9",
-              "contentSetSha256": "B89FBFE0391E706AA1C53108672F61F6FDA6A529B2092C3E9D5932C2ECF28F0D",
               "relationToPublished": "different"
             }
           ]
@@ -6235,91 +5752,6 @@
           ]
         },
         {
-          "catalogId": "pcsx2-hd-texture-packs-community-archive-ratchet-clank-hd-remaster-community-archive-variant-scus-97199-20260912",
-          "sourceArtifact": "Ratchet & Clank (USA) [SCUS-97199] HD Remaster.rar",
-          "sourceSha256": "BA9521B90AE7275B20E1E738E8F9553F2E4FED61B837B4AB2C7B19898DAE297D",
-          "assetName": "iav-ratchet-clank-scus-97199.zip",
-          "normalizedSha256": "FC01B102148FE5042AE2FB94339052A8908E63BC8EA614987A816399D288D810",
-          "manifestSha256": "97B66DFC95267DEA6ED133CE73EB5418132077E5763662486254A06736210369",
-          "contentSetSha256": "A90974E3415E7A7F2D6A4E294C8E98ABA2E594A41ECB516563E05512FDB58B94",
-          "comparedAgainst": [
-            "panda-venom-ratchet-and-clank-20260722"
-          ],
-          "sourceVariantEvidence": [
-            {
-              "label": "Content-hash-distinct variant compared with published serial matches: panda-venom-ratchet-and-clank-20260722",
-              "sourceUrl": "https://archive.org/details/pcsx2-hd-texture-packs",
-              "manifestSha256": "97B66DFC95267DEA6ED133CE73EB5418132077E5763662486254A06736210369",
-              "contentSetSha256": "A90974E3415E7A7F2D6A4E294C8E98ABA2E594A41ECB516563E05512FDB58B94",
-              "relationToPublished": "different"
-            }
-          ]
-        },
-        {
-          "catalogId": "pcsx2-hd-texture-packs-community-archive-aliens-versus-predator-extinction-hd-remaster-community-archive-variant-slus-20147-20260912",
-          "sourceArtifact": "Aliens Versus Predator Extinction (USA) [SLUS-20147] HD Remaster.rar",
-          "sourceSha256": "C23AEA1DEEBA84E45CF513C19F14457C8D6C36B2474F0D7A083F50EB2ED2C41D",
-          "assetName": "iav-aliens-versus-predator-extinction-slus-20147.zip",
-          "normalizedSha256": "4C4AC635F918DDFD8773B92EEA68EC7815425909410B1FD28248C5F775032848",
-          "manifestSha256": "3368456E4136C6CED291C2EBAF8E667BC5D0F364C9DFFF66AAB7AB0F02CADB2D",
-          "contentSetSha256": "8F1DA8879475727FA29A8D186F90949D6D02497DCC0C2EF68F9C4BB14EB8B897",
-          "comparedAgainst": [
-            "callofcthuloo-avp-extinction-android-slus-20147-20260726",
-            "callofcthuloo-avp-extinction-desktop-slus-20147-20260728"
-          ],
-          "sourceVariantEvidence": [
-            {
-              "label": "Content-hash-distinct variant compared with published serial matches: callofcthuloo-avp-extinction-android-slus-20147-20260726, callofcthuloo-avp-extinction-desktop-slus-20147-20260728",
-              "sourceUrl": "https://archive.org/details/pcsx2-hd-texture-packs",
-              "manifestSha256": "3368456E4136C6CED291C2EBAF8E667BC5D0F364C9DFFF66AAB7AB0F02CADB2D",
-              "contentSetSha256": "8F1DA8879475727FA29A8D186F90949D6D02497DCC0C2EF68F9C4BB14EB8B897",
-              "relationToPublished": "different"
-            }
-          ]
-        },
-        {
-          "catalogId": "pcsx2-hd-texture-packs-community-archive-dragon-ball-z-budokai-3-hd-remaster-community-archive-variant-slus-20998-20260912",
-          "sourceArtifact": "Dragon Ball Z Budokai 3 (USA) [SLUS-20998] HD Remaster.rar",
-          "sourceSha256": "08AB450CFD0E40DB4A9FC34B45B3CB5F1C6BE751181424073F9AFA86E8E12F33",
-          "assetName": "iav-dragon-ball-z-budokai-3-slus-20998.zip",
-          "normalizedSha256": "8967B7667B6C949516120688AF46396B5BDE67840B01629C62B8BBDC9559E889",
-          "manifestSha256": "A1B66DCEFDED047963314A46E2BEED9E615DCA464B59426DB852EED1126D3034",
-          "contentSetSha256": "D612452D0E738B29607A93AE9755ACAF2E9F81006BDE4A1447265E9133031BFF",
-          "comparedAgainst": [
-            "quicksliver1-dbz-budokai-3-slus-20998-20260722"
-          ],
-          "sourceVariantEvidence": [
-            {
-              "label": "Content-hash-distinct variant compared with published serial matches: quicksliver1-dbz-budokai-3-slus-20998-20260722",
-              "sourceUrl": "https://archive.org/details/pcsx2-hd-texture-packs",
-              "manifestSha256": "A1B66DCEFDED047963314A46E2BEED9E615DCA464B59426DB852EED1126D3034",
-              "contentSetSha256": "D612452D0E738B29607A93AE9755ACAF2E9F81006BDE4A1447265E9133031BFF",
-              "relationToPublished": "different"
-            }
-          ]
-        },
-        {
-          "catalogId": "pcsx2-hd-texture-packs-community-archive-tekken-5-hd-remaster-community-archive-variant-slus-21059-20260912",
-          "sourceArtifact": "Tekken 5 (USA) [SLUS-21059] HD Remaster.rar",
-          "sourceSha256": "597694A413416AB37D38B117ECE822EB9C4F08D6A0F326B7B5847AD6A871868E",
-          "assetName": "iav-tekken-5-slus-21059.zip",
-          "normalizedSha256": "CD66ACFDFBD5E915FCE2C3EC992FE7E0AA0BB3707C9358F80734B47B54ABB73C",
-          "manifestSha256": "FD4515F9C336E22DA6CA265DACDA4ACA2D278C0D22EF91315AB2F50D33B501E6",
-          "contentSetSha256": "508828E4BCAAA389F5DC26738E2768DD9D13E729B4FC647A2755C72B9DE0BB8D",
-          "comparedAgainst": [
-            "bl4ckh4nd-tekken-5-slus-21059-20260722"
-          ],
-          "sourceVariantEvidence": [
-            {
-              "label": "Content-hash-distinct variant compared with published serial matches: bl4ckh4nd-tekken-5-slus-21059-20260722",
-              "sourceUrl": "https://archive.org/details/pcsx2-hd-texture-packs",
-              "manifestSha256": "FD4515F9C336E22DA6CA265DACDA4ACA2D278C0D22EF91315AB2F50D33B501E6",
-              "contentSetSha256": "508828E4BCAAA389F5DC26738E2768DD9D13E729B4FC647A2755C72B9DE0BB8D",
-              "relationToPublished": "different"
-            }
-          ]
-        },
-        {
           "catalogId": "pcsx2-hd-texture-packs-community-archive-the-suffering-ties-that-bind-hd-remaster-community-archive-variant-slus-21189-20260912",
           "sourceArtifact": "The Suffering Ties That Bind (USA) [SLUS-21189] HD Remaster.rar",
           "sourceSha256": "D8B42898B07B95767D56A3A7CC330AC2E9C2D458FDC9314FF34FB351AC43528F",
@@ -6362,48 +5794,6 @@
           ]
         },
         {
-          "catalogId": "pcsx2-hd-texture-packs-community-archive-call-of-duty-3-hd-remaster-community-archive-variant-slus-21426-20260912",
-          "sourceArtifact": "Call of Duty 3 (USA) [SLUS-21426] HD Remaster.rar",
-          "sourceSha256": "75379B055944114CA4C580C7DE3FE49AA618B43336963C11CB31D8575ABC0E6F",
-          "assetName": "iav-call-of-duty-3-slus-21426.zip",
-          "normalizedSha256": "D832F81DBFB8EBB7910C86FD727EE174E9F3A4DBFF9448156501046B8F104A0C",
-          "manifestSha256": "86481FA07D26E444DF2886E820611D4B8D76124D30645425F199395A9FF9A41D",
-          "contentSetSha256": "85132240C20FF5962C6D6C723BB2CFDBE9701B89E9E0C0E86AF9AC019835B699",
-          "comparedAgainst": [
-            "panda-venom-call-of-duty-3-20260722"
-          ],
-          "sourceVariantEvidence": [
-            {
-              "label": "Content-hash-distinct variant compared with published serial matches: panda-venom-call-of-duty-3-20260722",
-              "sourceUrl": "https://archive.org/details/pcsx2-hd-texture-packs",
-              "manifestSha256": "86481FA07D26E444DF2886E820611D4B8D76124D30645425F199395A9FF9A41D",
-              "contentSetSha256": "85132240C20FF5962C6D6C723BB2CFDBE9701B89E9E0C0E86AF9AC019835B699",
-              "relationToPublished": "different"
-            }
-          ]
-        },
-        {
-          "catalogId": "pcsx2-hd-texture-packs-community-archive-need-for-speed-underground-hd-remaster-community-archive-variant-slus-20811-20260912",
-          "sourceArtifact": "Need for Speed Underground (USA) [SLUS-20811] HD Remaster.rar",
-          "sourceSha256": "E2D899BC4E2AB8BB0E4C2A089B31B7ECA7BF2E009F9E8C024A0D65D91BBEC5EC",
-          "assetName": "iav-need-for-speed-underground-slus-20811.zip",
-          "normalizedSha256": "F3D29144B2EA7B436697BC976F4FA0584CBD7B7B74EFD5AD28CF7440077AD8E2",
-          "manifestSha256": "A2F1C3F779DA7095F2B1E97E229F444CAD05F7A2642EF122A53CF0D0235CD942",
-          "contentSetSha256": "51381F252AC9E16402228ECF4B44C116DC8FB87C67575C92CA9B9384DC1FECC2",
-          "comparedAgainst": [
-            "bl4ckh4nd-nfs-underground-slus-20811-20260722"
-          ],
-          "sourceVariantEvidence": [
-            {
-              "label": "Content-hash-distinct variant compared with published serial matches: bl4ckh4nd-nfs-underground-slus-20811-20260722",
-              "sourceUrl": "https://archive.org/details/pcsx2-hd-texture-packs",
-              "manifestSha256": "A2F1C3F779DA7095F2B1E97E229F444CAD05F7A2642EF122A53CF0D0235CD942",
-              "contentSetSha256": "51381F252AC9E16402228ECF4B44C116DC8FB87C67575C92CA9B9384DC1FECC2",
-              "relationToPublished": "different"
-            }
-          ]
-        },
-        {
           "catalogId": "pcsx2-hd-texture-packs-community-archive-mortal-kombat-shaolin-monks-hd-remaster-community-archive-variant-slus-21087-20260912",
           "sourceArtifact": "Mortal Kombat Shaolin Monks (USA) [SLUS-21087] HD Remaster.rar",
           "sourceSha256": "09AFB22AACF57A5C30E16F00A681080FA2551272365F51A62735AD43E9370D13",
@@ -6427,27 +5817,6 @@
           ]
         },
         {
-          "catalogId": "pcsx2-hd-texture-packs-community-archive-teenage-mutant-ninja-turtles-hd-remaster-community-archive-variant-slus-20716-20260912",
-          "sourceArtifact": "Teenage Mutant Ninja Turtles (USA) [SLUS-20716] HD Remaster.rar",
-          "sourceSha256": "C52956E4EB5207E1EE047B5A76CAF1A899F9C670F2677EF60B11F134F9F65556",
-          "assetName": "iav-teenage-mutant-ninja-turtles-slus-20716.zip",
-          "normalizedSha256": "581D829A70F8D1729130AAD4F97FE2D284866D092237ECB554591EFAE9FB732C",
-          "manifestSha256": "9E22B1F709994D9E7DCF6B96609406E1D60D2BE90425B5E2CD98C352D29E6925",
-          "contentSetSha256": "C399875DF273A7A3C8C706875F01D97706BDAEBAC1A9C5D9336C590BB87DB232",
-          "comparedAgainst": [
-            "sal9im-teenage-mutant-ninja-turtles-slus-20716-20260726"
-          ],
-          "sourceVariantEvidence": [
-            {
-              "label": "Content-hash-distinct variant compared with published serial matches: sal9im-teenage-mutant-ninja-turtles-slus-20716-20260726",
-              "sourceUrl": "https://archive.org/details/pcsx2-hd-texture-packs",
-              "manifestSha256": "9E22B1F709994D9E7DCF6B96609406E1D60D2BE90425B5E2CD98C352D29E6925",
-              "contentSetSha256": "C399875DF273A7A3C8C706875F01D97706BDAEBAC1A9C5D9336C590BB87DB232",
-              "relationToPublished": "different"
-            }
-          ]
-        },
-        {
           "catalogId": "pcsx2-hd-texture-packs-community-archive-the-punisher-hd-remaster-community-archive-variant-slus-20864-20260912",
           "sourceArtifact": "The Punisher (USA) [SLUS-20864] HD Remaster.rar",
           "sourceSha256": "E6FA76930A0947804D9271FD7E3688DA2D942BA88B35719C377E389D18333DB2",
@@ -6465,27 +5834,6 @@
               "sourceUrl": "https://archive.org/details/pcsx2-hd-texture-packs",
               "manifestSha256": "427C46360ECB90244A7EBE63E4C913F5D03BA63D5FD0BF73DC50E3F5F1731C61",
               "contentSetSha256": "18AE9106504B853964047961D88B30E40A3C61C3C6CF26789FEA9226DE0F1D8B",
-              "relationToPublished": "different"
-            }
-          ]
-        },
-        {
-          "catalogId": "pcsx2-hd-texture-packs-community-archive-fatal-frame-ii-crimson-butterfly-hd-remaster-community-archive-variant-slus-20766-20260912",
-          "sourceArtifact": "Fatal Frame II Crimson Butterfly (USA) [SLUS-20766] HD Remaster.rar",
-          "sourceSha256": "64493548CCC393F089091FC429D05B606DCAB50C85774C51A1C5861F9676FCD0",
-          "assetName": "iav-fatal-frame-ii-crimson-butterfly-slus-20766.zip",
-          "normalizedSha256": "9642DBEE583E8B2B91EA491A707C44BE15C8491C17226C6C01BEDF97E01830F8",
-          "manifestSha256": "D232D4BD4C756D324709B68900884FD77EED54CB19AF64660B3E5EB0DA84D23B",
-          "contentSetSha256": "5C76960D78BD4E725AD9A6D7089A899CB099220972D63C488ACE142778949525",
-          "comparedAgainst": [
-            "panda-venom-fatal-frame-ii-20260722"
-          ],
-          "sourceVariantEvidence": [
-            {
-              "label": "Content-hash-distinct variant compared with published serial matches: panda-venom-fatal-frame-ii-20260722",
-              "sourceUrl": "https://archive.org/details/pcsx2-hd-texture-packs",
-              "manifestSha256": "D232D4BD4C756D324709B68900884FD77EED54CB19AF64660B3E5EB0DA84D23B",
-              "contentSetSha256": "5C76960D78BD4E725AD9A6D7089A899CB099220972D63C488ACE142778949525",
               "relationToPublished": "different"
             }
           ]
@@ -6555,48 +5903,6 @@
           ]
         },
         {
-          "catalogId": "pcsx2-hd-texture-packs-community-archive-need-for-speed-underground-2-hd-remaster-community-archive-variant-slus-21065-20260912",
-          "sourceArtifact": "Need for Speed Underground 2 (USA) [SLUS-21065] HD Remaster.rar",
-          "sourceSha256": "E0CFBD399DFA9FD0D7BB46D6F09A6A990C1EAB3CD9A23313C8E1661D9E12BC6A",
-          "assetName": "iav-need-for-speed-underground-2-slus-21065.zip",
-          "normalizedSha256": "46A09F68AEDF1F108CDAE139DE97F4B86B20B8E5319A1C6D22CD1CB52CF961F1",
-          "manifestSha256": "8FEA1869BD1857E9BAA24FAD05C268FF6DF21B3208585E62ACB7999DE68342B9",
-          "contentSetSha256": "8A21D97128798C98600BB56D066D177D7C0C3EC7347BA1D8299BF95B3DF7F3C1",
-          "comparedAgainst": [
-            "bl4ckh4nd-nfs-underground-2-slus-21065-20260722"
-          ],
-          "sourceVariantEvidence": [
-            {
-              "label": "Content-hash-distinct variant compared with published serial matches: bl4ckh4nd-nfs-underground-2-slus-21065-20260722",
-              "sourceUrl": "https://archive.org/details/pcsx2-hd-texture-packs",
-              "manifestSha256": "8FEA1869BD1857E9BAA24FAD05C268FF6DF21B3208585E62ACB7999DE68342B9",
-              "contentSetSha256": "8A21D97128798C98600BB56D066D177D7C0C3EC7347BA1D8299BF95B3DF7F3C1",
-              "relationToPublished": "different"
-            }
-          ]
-        },
-        {
-          "catalogId": "pcsx2-hd-texture-packs-community-archive-grandia-ii-hd-remaster-community-archive-variant-slus-20194-20260912",
-          "sourceArtifact": "Grandia II (USA) [SLUS-20194] HD Remaster.rar",
-          "sourceSha256": "4F9192A597AAAE680F17D6924D329073ECFA9502C36B5C777C54DC188EF085F1",
-          "assetName": "iav-grandia-ii-slus-20194.zip",
-          "normalizedSha256": "E6A16C41F404CDB5CB2ACC84E4F7219A163DB4BAFA1872BEE155BE5CB6BDA6A4",
-          "manifestSha256": "2237FF48DD6CC50A59806C54DB917C73E8EADD9AC6863CB9CD815F2AA81882E9",
-          "contentSetSha256": "514B5DB4F74B1A736C8FCD5B6E34BB9CD38492DDB28EDFEBC838FC28A293BE94",
-          "comparedAgainst": [
-            "panda-venom-grandia-ii-20260722"
-          ],
-          "sourceVariantEvidence": [
-            {
-              "label": "Content-hash-distinct variant compared with published serial matches: panda-venom-grandia-ii-20260722",
-              "sourceUrl": "https://archive.org/details/pcsx2-hd-texture-packs",
-              "manifestSha256": "2237FF48DD6CC50A59806C54DB917C73E8EADD9AC6863CB9CD815F2AA81882E9",
-              "contentSetSha256": "514B5DB4F74B1A736C8FCD5B6E34BB9CD38492DDB28EDFEBC838FC28A293BE94",
-              "relationToPublished": "different"
-            }
-          ]
-        },
-        {
           "catalogId": "pcsx2-hd-texture-packs-community-archive-nightmare-before-christmas-oogie-s-revenge-hd-remaster-community-archive-variant-slus-20860-20260912",
           "sourceArtifact": "Nightmare Before Christmas Oogie's Revenge (USA) [SLUS-20860] HD Remaster.rar",
           "sourceSha256": "E536B791C7A9568A48DA5AB078670F6F9D515372C0FED59FAC43067522531030",
@@ -6618,27 +5924,6 @@
           ]
         },
         {
-          "catalogId": "pcsx2-hd-texture-packs-community-archive-tenchu-fatal-shadows-hd-remaster-community-archive-variant-slus-21129-20260912",
-          "sourceArtifact": "Tenchu Fatal Shadows (USA) [SLUS-21129] HD Remaster.rar",
-          "sourceSha256": "D0EDDF78AE086F3887A712C0A6CFE73EA2D8F739709BFECF7B7D6A534DFBB392",
-          "assetName": "iav-tenchu-fatal-shadows-slus-21129.zip",
-          "normalizedSha256": "303FDF9C083FAE639CF6B22FE0FB8B9E3572EF0D9A5D198960E00A51D6908358",
-          "manifestSha256": "55C291438295E5C6B286C8CFAA113E5A1C512AF03DF25F0AB7AF1049CA66C8C4",
-          "contentSetSha256": "92CAA81FFA7396E3202AE17EF9348DADEED89490543FE49C9868BC2E4B0F56AC",
-          "comparedAgainst": [
-            "sombertwilight-tenchu-fatal-shadows-slus-21129-20260728"
-          ],
-          "sourceVariantEvidence": [
-            {
-              "label": "Content-hash-distinct variant compared with published serial matches: sombertwilight-tenchu-fatal-shadows-slus-21129-20260728",
-              "sourceUrl": "https://archive.org/details/pcsx2-hd-texture-packs",
-              "manifestSha256": "55C291438295E5C6B286C8CFAA113E5A1C512AF03DF25F0AB7AF1049CA66C8C4",
-              "contentSetSha256": "92CAA81FFA7396E3202AE17EF9348DADEED89490543FE49C9868BC2E4B0F56AC",
-              "relationToPublished": "different"
-            }
-          ]
-        },
-        {
           "catalogId": "pcsx2-hd-texture-packs-community-archive-the-suffering-hd-remaster-community-archive-variant-slus-20636-20260912",
           "sourceArtifact": "The Suffering (USA) [SLUS-20636] HD Remaster.rar",
           "sourceSha256": "DFFB62295D53BEA0E8BBEFFBF1037BD38D35E0AD4E6C4A7048DC06DAC040CAED",
@@ -6655,48 +5940,6 @@
               "sourceUrl": "https://archive.org/details/pcsx2-hd-texture-packs",
               "manifestSha256": "84C43817C4509E7A0C22ECE556518343BA3E9C4CC0E609D54847969FFA954B57",
               "contentSetSha256": "D54B649D152E8F3DE8F0C0D6F2588C3BD913705B31A6255277AF16AFC2AFA4B8",
-              "relationToPublished": "different"
-            }
-          ]
-        },
-        {
-          "catalogId": "pcsx2-hd-texture-packs-community-archive-ratchet-clank-going-commando-hd-remaster-community-archive-variant-scus-97268-20260912",
-          "sourceArtifact": "Ratchet & Clank Going Commando (USA) [SCUS-97268] HD Remaster.rar",
-          "sourceSha256": "1FA89B10A1C5F0DE7D511618B22B8E542B87E337397C61C9AE16948BD97EA25F",
-          "assetName": "iav-ratchet-clank-going-commando-scus-97268.zip",
-          "normalizedSha256": "173C0DF313C211C278FB81A4846A2A44EA642AC5B1ECD5924F56BE1F572C03ED",
-          "manifestSha256": "B212BB8D1709C4131E37980FD7A66B4B15578B284C89B5DCE5F59AE93E7EF6FA",
-          "contentSetSha256": "4A32FA5143574F6C57ABE86AB1868568CA007F4DB1D20443CE3DEE483FA5E577",
-          "comparedAgainst": [
-            "panda-venom-ratchet-going-commando-scus-97268-20260722"
-          ],
-          "sourceVariantEvidence": [
-            {
-              "label": "Content-hash-distinct variant compared with published serial matches: panda-venom-ratchet-going-commando-scus-97268-20260722",
-              "sourceUrl": "https://archive.org/details/pcsx2-hd-texture-packs",
-              "manifestSha256": "B212BB8D1709C4131E37980FD7A66B4B15578B284C89B5DCE5F59AE93E7EF6FA",
-              "contentSetSha256": "4A32FA5143574F6C57ABE86AB1868568CA007F4DB1D20443CE3DEE483FA5E577",
-              "relationToPublished": "different"
-            }
-          ]
-        },
-        {
-          "catalogId": "pcsx2-hd-texture-packs-community-archive-tekken-tag-tournament-hd-remaster-community-archive-variant-slus-20001-20260912",
-          "sourceArtifact": "Tekken Tag Tournament (USA) [SLUS-20001] HD Remaster.rar",
-          "sourceSha256": "DB49417BA2C0ABE5BAED3C4A3A24A96EADEC751873385AB560C2891DFD912806",
-          "assetName": "iav-tekken-tag-tournament-slus-20001.zip",
-          "normalizedSha256": "908CAE56D4915F4BB06B82D450319B6065B5E7F26435EC6CBF9130E222268FE9",
-          "manifestSha256": "F1FE5B0EBA1CE80B9FB742A71BD5245DD82001B8C7E2ACB69E7A39B60FA8008E",
-          "contentSetSha256": "D04C42AA45DB08807810EC7BFD31B6D01BF73A2173B8BA4EDAC7CCE0475CF81B",
-          "comparedAgainst": [
-            "bl4ckh4nd-tekken-tag-tournament-slus-20001-20260722"
-          ],
-          "sourceVariantEvidence": [
-            {
-              "label": "Content-hash-distinct variant compared with published serial matches: bl4ckh4nd-tekken-tag-tournament-slus-20001-20260722",
-              "sourceUrl": "https://archive.org/details/pcsx2-hd-texture-packs",
-              "manifestSha256": "F1FE5B0EBA1CE80B9FB742A71BD5245DD82001B8C7E2ACB69E7A39B60FA8008E",
-              "contentSetSha256": "D04C42AA45DB08807810EC7BFD31B6D01BF73A2173B8BA4EDAC7CCE0475CF81B",
               "relationToPublished": "different"
             }
           ]
@@ -6816,28 +6059,6 @@
           ]
         },
         {
-          "catalogId": "xxtherockoxx-soul-calibur-iii-hd-remaster-community-archive-variant-slus-21216-20260912",
-          "sourceArtifact": "Soul Calibur III (USA) [SLUS-21216] HD Remaster.rar",
-          "sourceSha256": "AD763F65D742D0B16495741336FC77318E5CB231E7B5C59E800DB2A5C53A7FF2",
-          "assetName": "iav-soul-calibur-iii-slus-21216.zip",
-          "normalizedSha256": "670D17390BA23EC6DD1AB37671E61D8E525DB52E1B502EBDAB40B46978CF3A94",
-          "manifestSha256": "8C6F91A265ACA463E1A5EA3F682D892DCDC22A390ED584AF334D6BF8DC137ECB",
-          "contentSetSha256": "CC6B9F7295AC919C8871954C70D65BE53DF4DBC852D419C3C4EBD3A48FB2B97D",
-          "comparedAgainst": [
-            "sombertwilight-soulcalibur-3-arcade-slus-21216-20260727",
-            "xxtherockoxx-soul-calibur-iii-slus-21216-20260722"
-          ],
-          "sourceVariantEvidence": [
-            {
-              "label": "Content-hash-distinct variant compared with published serial matches: sombertwilight-soulcalibur-3-arcade-slus-21216-20260727, xxtherockoxx-soul-calibur-iii-slus-21216-20260722",
-              "sourceUrl": "https://archive.org/details/pcsx2-hd-texture-packs",
-              "manifestSha256": "8C6F91A265ACA463E1A5EA3F682D892DCDC22A390ED584AF334D6BF8DC137ECB",
-              "contentSetSha256": "CC6B9F7295AC919C8871954C70D65BE53DF4DBC852D419C3C4EBD3A48FB2B97D",
-              "relationToPublished": "different"
-            }
-          ]
-        },
-        {
           "catalogId": "sombertwilight-tenchu-wrath-of-heaven-hd-remaster-community-archive-variant-slus-20397-20260912",
           "sourceArtifact": "Tenchu Wrath of Heaven (USA) [SLUS-20397] HD Remaster.rar",
           "sourceSha256": "CB9AC73435CD1255E9EAAE9F476375B3FA5BA27AC69B999DCB977F0C2DDF25F6",
@@ -6846,49 +6067,6 @@
           "manifestSha256": "4B97A251DFF671181393CDE8015FCAC327CB25574B67ACC9394BBF80076A9AD2",
           "contentSetSha256": "16FC27EF102A4195CD29873FDC78D807A7F265E75A0A6D9906F44A7007221A52",
           "comparedAgainst": []
-        },
-        {
-          "catalogId": "pcsx2-hd-texture-packs-community-archive-dynasty-warriors-3-hd-remaster-community-archive-variant-slus-20277-20260912",
-          "sourceArtifact": "Dynasty Warriors 3 (USA) [SLUS-20277] HD Remaster.rar",
-          "sourceSha256": "DD7D256771E81BBC9C818223D92F697536AB258478857AFD97F2CBDA2E43F60D",
-          "assetName": "iav-dynasty-warriors-3-slus-20277.zip",
-          "normalizedSha256": "F808A9B20ECFDAECB6BE805BEE6C2151EBF0E0219D86E6B272341F97A5480F99",
-          "manifestSha256": "A584AADDF0047C5A1FDC8300A9C98C044D3E1975CDE83E1CF40FDC2624C436FE",
-          "contentSetSha256": "E86CBA037F1847081C0C962DA23AFCF1FBDEA93F8E61F708D0B897B872D95010",
-          "comparedAgainst": [
-            "sombertwilight-dynasty-warriors-3-xl-slus-20277-20260728"
-          ],
-          "sourceVariantEvidence": [
-            {
-              "label": "Content-hash-distinct variant compared with published serial matches: sombertwilight-dynasty-warriors-3-xl-slus-20277-20260728",
-              "sourceUrl": "https://archive.org/details/pcsx2-hd-texture-packs",
-              "manifestSha256": "A584AADDF0047C5A1FDC8300A9C98C044D3E1975CDE83E1CF40FDC2624C436FE",
-              "contentSetSha256": "E86CBA037F1847081C0C962DA23AFCF1FBDEA93F8E61F708D0B897B872D95010",
-              "relationToPublished": "different"
-            }
-          ]
-        },
-        {
-          "catalogId": "hd-vehicle-icon-texture-pack-created-burnout-3-takedown-hd-remaster-community-archive-variant-slus-21050-20260912",
-          "sourceArtifact": "Burnout 3 Takedown (USA) [SLUS-21050] HD Remaster.rar",
-          "sourceSha256": "5D5D50ADEE9C0B7737FCA83EEA03F4787D04EE3713B313BA252D463217586C1C",
-          "assetName": "iav-burnout-3-takedown-slus-21050.zip",
-          "normalizedSha256": "7478555865F05E9E834F6E71CC3E756C8BFB3C6C35DA100DEB8F724D95FC561E",
-          "manifestSha256": "F88F66254CDFC85B06CDE653AE5C5386BBC1D4ED74EAEACA8FC5F3D5ADBB6478",
-          "contentSetSha256": "B70BDCC74BEC46AD2002BE1023BC1D3A26166ED1463CB0137093E630F55DCD4D",
-          "comparedAgainst": [
-            "hd-vehicle-icon-texture-pack-created-burnout-3-hd-vehicle-icons-texture-pack-slus-21050-20260728",
-            "panda-venom-burnout-3-takedown-20260722"
-          ],
-          "sourceVariantEvidence": [
-            {
-              "label": "Content-hash-distinct variant compared with published serial matches: hd-vehicle-icon-texture-pack-created-burnout-3-hd-vehicle-icons-texture-pack-slus-21050-20260728, panda-venom-burnout-3-takedown-20260722",
-              "sourceUrl": "https://archive.org/details/pcsx2-hd-texture-packs",
-              "manifestSha256": "F88F66254CDFC85B06CDE653AE5C5386BBC1D4ED74EAEACA8FC5F3D5ADBB6478",
-              "contentSetSha256": "B70BDCC74BEC46AD2002BE1023BC1D3A26166ED1463CB0137093E630F55DCD4D",
-              "relationToPublished": "different"
-            }
-          ]
         },
         {
           "catalogId": "pcsx2-hd-texture-packs-community-archive-grand-theft-auto-iii-hd-remaster-community-archive-variant-slus-20062-20260912",
@@ -6971,27 +6149,6 @@
           "comparedAgainst": []
         },
         {
-          "catalogId": "sombertwilight-death-by-degrees-hd-remaster-community-archive-variant-slus-20934-20260912",
-          "sourceArtifact": "Death by Degrees (USA) [SLUS-20934] HD Remaster.rar",
-          "sourceSha256": "5695731B46E3995095C5233D90E37727F1F2C072AD8F9A54541C63EB549B2550",
-          "assetName": "iav-death-by-degrees-slus-20934.zip",
-          "normalizedSha256": "B545D8847491F252C009A3B778744CBFCBF2B2B237C4A6FF75CA7FBEE28AF694",
-          "manifestSha256": "EDDA84FEEC247B194F06B8E57EB21F8998E5C7A47FE578B4A5FE6AFFE8AE1D27",
-          "contentSetSha256": "4CE9CC1903A962AD2AE5EFC2D74D313AC709E52D63FA4F9930C127D656E4BD1B",
-          "comparedAgainst": [
-            "sombertwilight-death-by-degrees-slus-20934-20260726"
-          ],
-          "sourceVariantEvidence": [
-            {
-              "label": "Content-hash-distinct variant compared with published serial matches: sombertwilight-death-by-degrees-slus-20934-20260726",
-              "sourceUrl": "https://archive.org/details/pcsx2-hd-texture-packs",
-              "manifestSha256": "EDDA84FEEC247B194F06B8E57EB21F8998E5C7A47FE578B4A5FE6AFFE8AE1D27",
-              "contentSetSha256": "4CE9CC1903A962AD2AE5EFC2D74D313AC709E52D63FA4F9930C127D656E4BD1B",
-              "relationToPublished": "different"
-            }
-          ]
-        },
-        {
           "catalogId": "xxtherockoxx-silent-hill-origins-hd-remaster-community-archive-variant-slus-21731-20260912",
           "sourceArtifact": "Silent Hill Origins (USA) [SLUS-21731] HD Remaster.rar",
           "sourceSha256": "0D1BEC87B69F18B97AEC921680E0819CCEEC29847C1903E1D373B101A9255C34",
@@ -7051,50 +6208,6 @@
               "sourceUrl": "https://archive.org/details/pcsx2-hd-texture-packs",
               "manifestSha256": "6FBA6EA71DC8892CF7BE923440F45AE675CBB18C3BAA5F587286A289C37A62FE",
               "contentSetSha256": "57C378C4E19C24A3091A557290C38DDF8A7F55C5B57017E9379464EBEDCB2801",
-              "relationToPublished": "different"
-            }
-          ]
-        },
-        {
-          "catalogId": "panda-venom-god-of-war-hd-remaster-community-archive-variant-scus-97399-20260912",
-          "sourceArtifact": "God of War (USA) [SCUS-97399] HD Remaster.rar",
-          "sourceSha256": "27B059AEAC3882AFB7BCCEA250E7AEA62607EED839DE420BD565B1E9B14D2BC9",
-          "assetName": "iav-god-of-war-scus-97399.zip",
-          "normalizedSha256": "3F6BE55388B58BEABB00E876A66E4CEBED99D308F13D384C6473A4BF319F3157",
-          "manifestSha256": "3E80B1DED2A044ECD826BFF0BA1380C2AB189874665A52678FA5F6C82217719B",
-          "contentSetSha256": "F6485EDEFA4B3E048D900FF4B861CA5F879832BCA38539EB3796E9F1BC0A0FE7",
-          "comparedAgainst": [
-            "panda-venom-god-of-war-20260722"
-          ],
-          "sourceVariantEvidence": [
-            {
-              "label": "Content-hash-distinct variant compared with published serial matches: panda-venom-god-of-war-20260722",
-              "sourceUrl": "https://archive.org/details/pcsx2-hd-texture-packs",
-              "manifestSha256": "3E80B1DED2A044ECD826BFF0BA1380C2AB189874665A52678FA5F6C82217719B",
-              "contentSetSha256": "F6485EDEFA4B3E048D900FF4B861CA5F879832BCA38539EB3796E9F1BC0A0FE7",
-              "relationToPublished": "different"
-            }
-          ]
-        },
-        {
-          "catalogId": "sombershroud-need-for-speed-most-wanted-black-edition-hd-remaster-community-archive-variant-slus-21351-20260912",
-          "sourceArtifact": "Need for Speed Most Wanted Black Edition (USA) [SLUS-21351] HD Remaster.rar",
-          "sourceSha256": "F020B8CB053F27A4689A09C9EE9F4781FEF70088A2185AB195F1BE0A362C4BF3",
-          "assetName": "iav-need-for-speed-most-wanted-black-edition-slus-21351.zip",
-          "normalizedSha256": "2B8A8D9AEA08EA8B54CAAD7F1F1A26DE826B4C801AC7D4E6C57D82F22766EB26",
-          "manifestSha256": "6AF5A717C703A73B0AA36B937D984A2ABC24B98521A5A4C931ACD71E5E527233",
-          "contentSetSha256": "51B8A3C07C24DFDD174DA69CAF1FAA9FA3A81B8103A1FC4066222B4B701CD82A",
-          "comparedAgainst": [
-            "bl4ckh4nd-nfs-most-wanted-black-edition-slus-21351-20260722",
-            "sombershroud-nfs-most-wanted-black-edition-slus-21351",
-            "texture-pack-credited-to-bl4ckh4nd-by-the-curated-pcsx2-hd-texture-project-list-original-archive-filename-need-for-speed-most-wanted-hd-remaster-community-archive-slus-21267-20260728"
-          ],
-          "sourceVariantEvidence": [
-            {
-              "label": "Content-hash-distinct variant compared with published serial matches: bl4ckh4nd-nfs-most-wanted-black-edition-slus-21351-20260722, sombershroud-nfs-most-wanted-black-edition-slus-21351, texture-pack-credited-to-bl4ckh4nd-by-the-curated-pcsx2-hd-texture-project-list-original-archive-filename-need-for-speed-most-wanted-hd-remaster-community-archive-slus-21267-20260728",
-              "sourceUrl": "https://archive.org/details/pcsx2-hd-texture-packs",
-              "manifestSha256": "6AF5A717C703A73B0AA36B937D984A2ABC24B98521A5A4C931ACD71E5E527233",
-              "contentSetSha256": "51B8A3C07C24DFDD174DA69CAF1FAA9FA3A81B8103A1FC4066222B4B701CD82A",
               "relationToPublished": "different"
             }
           ]
@@ -7197,27 +6310,6 @@
           "manifestSha256": "B6F75DAF55314B0BDEE9CDA64D840E835E0CF1589980B135E3B68727503C9B0A",
           "contentSetSha256": "FBA033CB90BF3B02F758415E22A54BC26D7F0AD47F7787733F1A26B540315DA8",
           "comparedAgainst": []
-        },
-        {
-          "catalogId": "sombershroud-tekken-4-hd-remaster-community-archive-variant-slus-20328-20260912",
-          "sourceArtifact": "Tekken 4 (USA) [SLUS-20328] HD Remaster.rar",
-          "sourceSha256": "463D4D56F24AF42999CA6DC8AB59F3AFA4CAC17CE70ED0500D1393204EB0E37E",
-          "assetName": "iav-tekken-4-slus-20328.zip",
-          "normalizedSha256": "83995D4A69BC82059A0C76ED0AE2EE234E5B1394D5C6957CE0E1D4829705301C",
-          "manifestSha256": "B68D1019AF7C55B74E331417FC5463C2A4D0B9D9AE63D7A93A465054CA487DFC",
-          "contentSetSha256": "93A3C0A6AED7E4A296627677D4146E88F2734018943137248C642A4F2F6870AB",
-          "comparedAgainst": [
-            "sombershroud-tekken-4-slus-20328-20260722"
-          ],
-          "sourceVariantEvidence": [
-            {
-              "label": "Content-hash-distinct variant compared with published serial matches: sombershroud-tekken-4-slus-20328-20260722",
-              "sourceUrl": "https://archive.org/details/pcsx2-hd-texture-packs",
-              "manifestSha256": "B68D1019AF7C55B74E331417FC5463C2A4D0B9D9AE63D7A93A465054CA487DFC",
-              "contentSetSha256": "93A3C0A6AED7E4A296627677D4146E88F2734018943137248C642A4F2F6870AB",
-              "relationToPublished": "different"
-            }
-          ]
         },
         {
           "catalogId": "yamijpg-cold-fear-hd-texture-pack-slus-21047-20260912",
@@ -7377,27 +6469,6 @@
           ]
         },
         {
-          "catalogId": "pcsx2-hd-texture-packs-community-mirror-digital-devil-saga-hd-texture-pack-slus-20974-20260912",
-          "sourceArtifact": "SLUS-20974.7z",
-          "sourceSha256": "DEFC81EF954BE1C362412CB57E06CDCA4E4CD350B99A53DEBDCD8CE5F1F78C9F",
-          "assetName": "digital-devil-saga-community-slus-20974.zip",
-          "normalizedSha256": "E1FCF25F39823CDA34BD079288F187210974AB5BF06D57B9F763D2CBA7F90ADE",
-          "manifestSha256": "34C4E59686E5A6AD602597AF94AD26917E362335EB22426E54B7776BDFFB1EED",
-          "contentSetSha256": "0B69483AB096B39375C97A39415EA28620292EA3CCB539DCFB386E9531A6B895",
-          "comparedAgainst": [
-            "panda-venom-digital-devil-saga-20260722"
-          ],
-          "sourceVariantEvidence": [
-            {
-              "label": "Content-hash-distinct variant compared with published serial matches: panda-venom-digital-devil-saga-20260722",
-              "sourceUrl": "https://4pda.to/forum/index.php?showtopic=1036821&st=16920",
-              "manifestSha256": "34C4E59686E5A6AD602597AF94AD26917E362335EB22426E54B7776BDFFB1EED",
-              "contentSetSha256": "0B69483AB096B39375C97A39415EA28620292EA3CCB539DCFB386E9531A6B895",
-              "relationToPublished": "different"
-            }
-          ]
-        },
-        {
           "catalogId": "pcsx2-hd-texture-packs-community-mirror-persona-3-fes-hd-texture-pack-slus-21621-20260912",
           "sourceArtifact": "Persona 3 FES v0.95.7z",
           "sourceSha256": "399CED5C43932055C4B102677F74EA4260E22A164F2F853CE85CF45725734DE0",
@@ -7520,27 +6591,6 @@
               "sourceUrl": "https://4pda.to/forum/index.php?showtopic=1036821&st=16920",
               "manifestSha256": "9FDC79509DBB23069FA3F92CB458DB1DB0A13F2F59FB2BB58FDD1767D00761D6",
               "contentSetSha256": "6D2B974379F2C18DDD6BD931E268C3C589ED522E0B10A12F79CB34FE7683B249",
-              "relationToPublished": "different"
-            }
-          ]
-        },
-        {
-          "catalogId": "pcsx2-hd-texture-packs-community-mirror-trapt-hd-texture-pack-slus-21255-20260912",
-          "sourceArtifact": "SLUS-21255.7z",
-          "sourceSha256": "7CE42EC05D16315144DF1C7465A93E27FF7B3035BBC0592BC51ACB1E1575DC05",
-          "assetName": "trapt-community-slus-21255.zip",
-          "normalizedSha256": "F671BB5851711AB40628CD81DB03A073B52720AC274FA483D8921313A9E0C419",
-          "manifestSha256": "66ECD5786E66DEB94623A53437A3F99EBE401710793679EE78486B69E48B7B4F",
-          "contentSetSha256": "72F40803FD1DDEFA284D8CC7DC4B1615452DECC3D9DA03521C0D84B24A9DB0E9",
-          "comparedAgainst": [
-            "panda-venom-trapt-20260722"
-          ],
-          "sourceVariantEvidence": [
-            {
-              "label": "Content-hash-distinct variant compared with published serial matches: panda-venom-trapt-20260722",
-              "sourceUrl": "https://4pda.to/forum/index.php?showtopic=1036821&st=16920",
-              "manifestSha256": "66ECD5786E66DEB94623A53437A3F99EBE401710793679EE78486B69E48B7B4F",
-              "contentSetSha256": "72F40803FD1DDEFA284D8CC7DC4B1615452DECC3D9DA03521C0D84B24A9DB0E9",
               "relationToPublished": "different"
             }
           ]
@@ -10567,6 +9617,676 @@
           ]
         }
       ]
+    }
+  ],
+  "retired": [
+    {
+      "catalogId": "pcsx2-hd-texture-packs-community-archive-twisted-metal-black-hd-remaster-community-archive-variant-scus-97101-20260912",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "xxtherockoxx-twisted-metal-black-scus-97101-20260722",
+      "reason": "Byte-identical texture set (same file names, sizes and CRC-32 for every texture) already listed under the original author's entry.",
+      "sha256": "43E1CD301D55C167620E04FC819FE4C763506494FB904B4BC5E2767083AE9774",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/iav-twisted-metal-black-scus-97101.zip"
+      ],
+      "batchId": "2026-09-12-018",
+      "sourceSha256": "0B6FF1EBE30B7F16F3CCCE492C4364A860C9E7E3FE0B134AF5AF6538F86266F6",
+      "manifestSha256": "9B082764884057AC6155A11E067E4EE35488B4EEE1C65E13B3BCBBF479836164",
+      "contentSetSha256": "394C3D70CA0FF455A862839079E2DFFF26BE8FAF21450EC7678BFC9CC256E280"
+    },
+    {
+      "catalogId": "pcsx2-hd-texture-packs-community-archive-spider-man-2-hd-remaster-community-archive-variant-slus-20776-20260912",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "panda-venom-spider-man-2-ui-font-slus-20776-20260722",
+      "reason": "Byte-identical texture set (same file names, sizes and CRC-32 for every texture) already listed under the original author's entry.",
+      "sha256": "0AC90D6FF43D703CFFAD055DE55317CDD7D0E973CAF26DAD4822789D2E323D54",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/iav-spider-man-2-slus-20776.zip"
+      ],
+      "batchId": "2026-09-12-018",
+      "sourceSha256": "1AD6CC81FF4FF55FEB0AEA75943F0919C201144B4C8D9463FD52C0ECF1C555FF",
+      "manifestSha256": "D5C909949E5DAF4D827DFC1EBDB74D5FFACD8A785B6084FB0C0A07C579D20BFB",
+      "contentSetSha256": "88F403B2BA8315C6A6C6F3F1547ADAC3E3AFB77A30540CB070E080EBF9414094"
+    },
+    {
+      "catalogId": "pcsx2-hd-texture-packs-community-archive-tekken-tag-tournament-hd-remaster-community-archive-variant-slus-20001-20260912",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "bl4ckh4nd-tekken-tag-tournament-slus-20001-20260722",
+      "reason": "Byte-identical texture set (same file names, sizes and CRC-32 for every texture) already listed under the original author's entry.",
+      "sha256": "908CAE56D4915F4BB06B82D450319B6065B5E7F26435EC6CBF9130E222268FE9",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/iav-tekken-tag-tournament-slus-20001.zip"
+      ],
+      "batchId": "2026-09-12-018",
+      "sourceSha256": "DB49417BA2C0ABE5BAED3C4A3A24A96EADEC751873385AB560C2891DFD912806",
+      "manifestSha256": "F1FE5B0EBA1CE80B9FB742A71BD5245DD82001B8C7E2ACB69E7A39B60FA8008E",
+      "contentSetSha256": "D04C42AA45DB08807810EC7BFD31B6D01BF73A2173B8BA4EDAC7CCE0475CF81B"
+    },
+    {
+      "catalogId": "pcsx2-hd-texture-packs-community-archive-ratchet-clank-going-commando-hd-remaster-community-archive-variant-scus-97268-20260912",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "panda-venom-ratchet-going-commando-scus-97268-20260722",
+      "reason": "Byte-identical texture set (same file names, sizes and CRC-32 for every texture) already listed under the original author's entry.",
+      "sha256": "173C0DF313C211C278FB81A4846A2A44EA642AC5B1ECD5924F56BE1F572C03ED",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/iav-ratchet-clank-going-commando-scus-97268.zip"
+      ],
+      "batchId": "2026-09-12-018",
+      "sourceSha256": "1FA89B10A1C5F0DE7D511618B22B8E542B87E337397C61C9AE16948BD97EA25F",
+      "manifestSha256": "B212BB8D1709C4131E37980FD7A66B4B15578B284C89B5DCE5F59AE93E7EF6FA",
+      "contentSetSha256": "4A32FA5143574F6C57ABE86AB1868568CA007F4DB1D20443CE3DEE483FA5E577"
+    },
+    {
+      "catalogId": "texture-pack-credited-to-bl4ckh4nd-by-the-curated-pcsx2-hd-texture-project-list-original-archive-filename-need-for-speed-most-wanted-hd-remaster-community-archive-slus-21267-20260728",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "bl4ckh4nd-nfs-most-wanted-black-edition-slus-21351-20260722",
+      "reason": "Byte-identical texture set (same file names, sizes and CRC-32 for every texture) already listed under the original author's entry.",
+      "sha256": "1F1645AC59B7D6E609C3337FA4A981CF516E41DE171B525707D65F372EE5C659",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/ia-need-for-speed-most-wanted-slus-21267.zip"
+      ],
+      "batchId": "2026-07-28-017",
+      "sourceSha256": "847DDCDE0B2F10FD3CCCA17728D0638E0D18DE75A4DE89A70D70094568EA5B21",
+      "manifestSha256": "36A45FD87F587D7CD5672EDA1FAF78C7A65C96B2332120BC748BCF70075F6953",
+      "contentSetSha256": "F62E9C16AAF0DF529D22FA5ED27B78C7370D177A22F571AB8A0429438BCBEADD"
+    },
+    {
+      "catalogId": "sombershroud-tekken-4-hd-remaster-community-archive-variant-slus-20328-20260912",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "sombershroud-tekken-4-slus-20328-20260722",
+      "reason": "Byte-identical texture set (same file names, sizes and CRC-32 for every texture) already listed under the original author's entry.",
+      "sha256": "83995D4A69BC82059A0C76ED0AE2EE234E5B1394D5C6957CE0E1D4829705301C",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/iav-tekken-4-slus-20328.zip"
+      ],
+      "batchId": "2026-09-12-019",
+      "sourceSha256": "463D4D56F24AF42999CA6DC8AB59F3AFA4CAC17CE70ED0500D1393204EB0E37E",
+      "manifestSha256": "B68D1019AF7C55B74E331417FC5463C2A4D0B9D9AE63D7A93A465054CA487DFC",
+      "contentSetSha256": "93A3C0A6AED7E4A296627677D4146E88F2734018943137248C642A4F2F6870AB"
+    },
+    {
+      "catalogId": "bl4ckh4nd-mortal-kombat-shaolin-monks-slus-21087-20260728",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "bl4ckh4nd-mk-shaolin-monks-slus-21087-20240327",
+      "reason": "Byte-identical texture set (same file names, sizes and CRC-32 for every texture) already listed under the original author's entry.",
+      "sha256": "DF6A87671F4335B43205766DAA102E56CBC5111FAE2D8A26539D8D0EBA5952BD",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/mortal-kombat-shaolin-monks-bl4ckh4nd.zip"
+      ],
+      "batchId": "2026-07-28-017",
+      "sourceSha256": "6BDB0D66013FFCE0C5095E529CDF5D9BE2EB14437458AB609E108DBDD735DF00",
+      "manifestSha256": "AA6B85910EE6BEF40E46F22B097ADAA98042383DB2BFAFE4DD82C43E0A2555FB",
+      "contentSetSha256": "5F69C0B9C59A3845B619B76B87D021373AA64711125B0F0EC05C740480769F6F"
+    },
+    {
+      "catalogId": "xxtherockoxx-soul-calibur-iii-hd-remaster-community-archive-variant-slus-21216-20260912",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "xxtherockoxx-soul-calibur-iii-slus-21216-20260722",
+      "reason": "Byte-identical texture set (same file names, sizes and CRC-32 for every texture) already listed under the original author's entry.",
+      "sha256": "670D17390BA23EC6DD1AB37671E61D8E525DB52E1B502EBDAB40B46978CF3A94",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/iav-soul-calibur-iii-slus-21216.zip"
+      ],
+      "batchId": "2026-09-12-019",
+      "sourceSha256": "AD763F65D742D0B16495741336FC77318E5CB231E7B5C59E800DB2A5C53A7FF2",
+      "manifestSha256": "8C6F91A265ACA463E1A5EA3F682D892DCDC22A390ED584AF334D6BF8DC137ECB",
+      "contentSetSha256": "CC6B9F7295AC919C8871954C70D65BE53DF4DBC852D419C3C4EBD3A48FB2B97D"
+    },
+    {
+      "catalogId": "pcsx2-hd-texture-packs-community-archive-dragon-ball-z-budokai-3-hd-remaster-community-archive-variant-slus-20998-20260912",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "quicksliver1-dbz-budokai-3-slus-20998-20260722",
+      "reason": "Byte-identical texture set (same file names, sizes and CRC-32 for every texture) already listed under the original author's entry.",
+      "sha256": "8967B7667B6C949516120688AF46396B5BDE67840B01629C62B8BBDC9559E889",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/iav-dragon-ball-z-budokai-3-slus-20998.zip"
+      ],
+      "batchId": "2026-09-12-018",
+      "sourceSha256": "08AB450CFD0E40DB4A9FC34B45B3CB5F1C6BE751181424073F9AFA86E8E12F33",
+      "manifestSha256": "A1B66DCEFDED047963314A46E2BEED9E615DCA464B59426DB852EED1126D3034",
+      "contentSetSha256": "D612452D0E738B29607A93AE9755ACAF2E9F81006BDE4A1447265E9133031BFF"
+    },
+    {
+      "catalogId": "sombertwilight-super-dragon-ball-z-slus-21442-20260728",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "sombertwilight-super-dragon-ball-z-slus-21442-20260722",
+      "reason": "Byte-identical texture set (same file names, sizes and CRC-32 for every texture) already listed under the original author's entry.",
+      "sha256": "A76FA3A96D49CC2EC6BF53D5322EA6C6BED127941320241225CB9F287D36ED23",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/super-dragon-ball-z-sombertwilight-m1bqm0.zip"
+      ],
+      "batchId": "2026-07-28-017",
+      "sourceSha256": "4BBCF5BBF88DF1C5CF03FA56D4909E0F09E202EEEA687AE2890AEC332FD9A84A",
+      "manifestSha256": "32D3CAFC5CE37C1BB0C2B96CDDE6E2241C72552D2DBA0321942CADAE50CD0895",
+      "contentSetSha256": "ABAD87561A12E2F4310BC999DB1385B8C46C6118C841DD444EB7B06B0B122311"
+    },
+    {
+      "catalogId": "pcsx2-hd-texture-packs-community-archive-need-for-speed-underground-hd-remaster-community-archive-variant-slus-20811-20260912",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "bl4ckh4nd-nfs-underground-slus-20811-20260722",
+      "reason": "Byte-identical texture set (same file names, sizes and CRC-32 for every texture) already listed under the original author's entry.",
+      "sha256": "F3D29144B2EA7B436697BC976F4FA0584CBD7B7B74EFD5AD28CF7440077AD8E2",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/iav-need-for-speed-underground-slus-20811.zip"
+      ],
+      "batchId": "2026-09-12-018",
+      "sourceSha256": "E2D899BC4E2AB8BB0E4C2A089B31B7ECA7BF2E009F9E8C024A0D65D91BBEC5EC",
+      "manifestSha256": "A2F1C3F779DA7095F2B1E97E229F444CAD05F7A2642EF122A53CF0D0235CD942",
+      "contentSetSha256": "51381F252AC9E16402228ECF4B44C116DC8FB87C67575C92CA9B9384DC1FECC2"
+    },
+    {
+      "catalogId": "pcsx2-hd-texture-packs-community-archive-need-for-speed-underground-2-hd-remaster-community-archive-variant-slus-21065-20260912",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "bl4ckh4nd-nfs-underground-2-slus-21065-20260722",
+      "reason": "Byte-identical texture set (same file names, sizes and CRC-32 for every texture) already listed under the original author's entry.",
+      "sha256": "46A09F68AEDF1F108CDAE139DE97F4B86B20B8E5319A1C6D22CD1CB52CF961F1",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/iav-need-for-speed-underground-2-slus-21065.zip"
+      ],
+      "batchId": "2026-09-12-018",
+      "sourceSha256": "E0CFBD399DFA9FD0D7BB46D6F09A6A990C1EAB3CD9A23313C8E1661D9E12BC6A",
+      "manifestSha256": "8FEA1869BD1857E9BAA24FAD05C268FF6DF21B3208585E62ACB7999DE68342B9",
+      "contentSetSha256": "8A21D97128798C98600BB56D066D177D7C0C3EC7347BA1D8299BF95B3DF7F3C1"
+    },
+    {
+      "catalogId": "bl4ckh4nd-need-for-speed-prostreet-slus-21658-20260728",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "bl4ckh4nd-nfs-prostreet-slus-21658-20240325",
+      "reason": "Byte-identical texture set (same file names, sizes and CRC-32 for every texture) already listed under the original author's entry.",
+      "sha256": "39E1E450FF9C4F425C5CDDBFF3CA588AAF5B8C9E9F7A02E52391DDDD0F26D839",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/need-for-speed-prostreet-bl4ckh4nd.zip"
+      ],
+      "batchId": "2026-07-28-017",
+      "sourceSha256": "D116AFCE5160A60EEAF9DD03EC499000E31B661A06FA6726082749BD17A8C34C",
+      "manifestSha256": "1CA1AEC508B88B82AFBE47F79259FBF2BCD781106A711BCD33EF21FAE935744C",
+      "contentSetSha256": "22F522B3373CC32DB34EA1142C7E5ED38CAB37D3ED90339DFC751C61A67BAEAD"
+    },
+    {
+      "catalogId": "pcsx2-hd-texture-packs-community-archive-tekken-5-hd-remaster-community-archive-variant-slus-21059-20260912",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "bl4ckh4nd-tekken-5-slus-21059-20260722",
+      "reason": "Byte-identical texture set (same file names, sizes and CRC-32 for every texture) already listed under the original author's entry.",
+      "sha256": "CD66ACFDFBD5E915FCE2C3EC992FE7E0AA0BB3707C9358F80734B47B54ABB73C",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/iav-tekken-5-slus-21059.zip"
+      ],
+      "batchId": "2026-09-12-018",
+      "sourceSha256": "597694A413416AB37D38B117ECE822EB9C4F08D6A0F326B7B5847AD6A871868E",
+      "manifestSha256": "FD4515F9C336E22DA6CA265DACDA4ACA2D278C0D22EF91315AB2F50D33B501E6",
+      "contentSetSha256": "508828E4BCAAA389F5DC26738E2768DD9D13E729B4FC647A2755C72B9DE0BB8D"
+    },
+    {
+      "catalogId": "bl4ckh4nd-spyro-enter-the-dragonfly-slus-20315-20260728",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "bl4ckh4nd-spyro-enter-the-dragonfly-slus-20315-20221202",
+      "reason": "Byte-identical texture set (same file names, sizes and CRC-32 for every texture) already listed under the original author's entry.",
+      "sha256": "FF1640D5BC6997D94830275E1E4B4C50CA6A9B99A06ABCB6510DD13C34748FF4",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/spyro-enter-the-dragonfly-bl4ckh4nd.zip"
+      ],
+      "batchId": "2026-07-28-017",
+      "sourceSha256": "9D4E2057B5486EEBCE31D19746B1D0C070FB45B3CE2585869619D820068EB1A9",
+      "manifestSha256": "8437BA14685AA9ED01812D47E829C93320BD7566E1D079F4F6E9C34BC2CB195E",
+      "contentSetSha256": "BD13AC12E0CB815CC6F0BDEA290A47E9813C5921096CAEF2D41E74B53A48DC04"
+    },
+    {
+      "catalogId": "bl4ckh4nd-sly-3-honor-among-thieves-scus-97464-20260728",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "bl4ckh4nd-sly-3-scus-97464-20260722",
+      "reason": "Byte-identical texture set (same file names, sizes and CRC-32 for every texture) already listed under the original author's entry.",
+      "sha256": "B296940639BA1292A8F26D7C491F1505FB54DFB6BB2931C9D7484827AF7AF4E0",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/sly-3-honor-among-thieves-bl4ckh4nd.zip"
+      ],
+      "batchId": "2026-07-28-017",
+      "sourceSha256": "465DF77B0AA97829CB60564962D0CFFAA26C7B5B4F489B050F271B3731F2B9B8",
+      "manifestSha256": "6C38DEA59BE3661690E230AF5D08D971B40D26E9BA4420694A88C0BAAF4C4BE2",
+      "contentSetSha256": "ECCEB78C1834E004291B9DC45CA75A6519A82AADC8B1D82DBE671D27942017F3"
+    },
+    {
+      "catalogId": "bl4ckh4nd-sly-2-band-of-thieves-scus-97316-20260728",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "bl4ckh4nd-sly-2-scus-97316-20260722",
+      "reason": "Byte-identical texture set (same file names, sizes and CRC-32 for every texture) already listed under the original author's entry.",
+      "sha256": "CB783A9688B199A6F087A3BA21F92A9B96A97DD19555FE8B2613D7DBBA701290",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/sly-2-band-of-thieves-bl4ckh4nd.zip"
+      ],
+      "batchId": "2026-07-28-017",
+      "sourceSha256": "330014EEE7998927A81A1DA8145B33264A6226989F3A848C73F3AFE806E51F87",
+      "manifestSha256": "88B698E329696BC98AF2C715C8362CD4920DD85768773C7088C49F425D13A6FA",
+      "contentSetSha256": "5B8D643090F30B9C4B9D6A342CB172EA94DD1F7D3B741E556FDEBA1C20C14785"
+    },
+    {
+      "catalogId": "bl4ckh4nd-jak-and-daxter-the-lost-frontier-scus-97558-20260728",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "bl4ckh4nd-jak-lost-frontier-scus-97558-20260722",
+      "reason": "Byte-identical texture set (same file names, sizes and CRC-32 for every texture) already listed under the original author's entry.",
+      "sha256": "18F324C4302DE3F77480A94124EFE9AF4E484DD6FC70A9D5E33D86F716DD5C19",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/jak-and-daxter-the-lost-frontier-bl4ckh4nd.zip"
+      ],
+      "batchId": "2026-07-28-017",
+      "sourceSha256": "60728B13CE04F31E703A7860E2C1C243ACFE0927C54872E1847301C174137E8C",
+      "manifestSha256": "87FFBED35E4486A9ECB6498996AF04C73BAA573C809B92827F613578B3B271BB",
+      "contentSetSha256": "C0002579A64E0B5E09B6BF32A1ADFAF97270BEBD71B98C4C8946FE4DD1945B2F"
+    },
+    {
+      "catalogId": "bl4ckh4nd-wwf-smackdown-just-bring-it-slus-20316-20260728",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "bl4ckh4nd-wwf-just-bring-it-slus-20316-20260722",
+      "reason": "Byte-identical texture set (same file names, sizes and CRC-32 for every texture) already listed under the original author's entry.",
+      "sha256": "EA13D7D8CA9266E9E1963783CDA3814C34E165AEDC9DF7B70FC8A44E956572B3",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/wwf-smackdown-just-bring-it-bl4ckh4nd.zip"
+      ],
+      "batchId": "2026-07-28-017",
+      "sourceSha256": "1BE314E6DB0CEEE44AC408A818D0FB1715DBC00467FCC4E28096C259E4179C15",
+      "manifestSha256": "24E971B17F7DC6B95E52428121372B6DC3CD91EF645090C6092FDEDDFA0BAD1B",
+      "contentSetSha256": "0301775DE21A8CA555A28525FE79BE5E0ED4652E180CA32C71DB3319AB0EA719"
+    },
+    {
+      "catalogId": "sombershroud-need-for-speed-most-wanted-black-edition-hd-remaster-community-archive-variant-slus-21351-20260912",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "sombershroud-nfs-most-wanted-black-edition-slus-21351",
+      "reason": "Byte-identical texture set (same file names, sizes and CRC-32 for every texture) already listed under the original author's entry.",
+      "sha256": "2B8A8D9AEA08EA8B54CAAD7F1F1A26DE826B4C801AC7D4E6C57D82F22766EB26",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/iav-need-for-speed-most-wanted-black-edition-slus-21351.zip"
+      ],
+      "batchId": "2026-09-12-019",
+      "sourceSha256": "F020B8CB053F27A4689A09C9EE9F4781FEF70088A2185AB195F1BE0A362C4BF3",
+      "manifestSha256": "6AF5A717C703A73B0AA36B937D984A2ABC24B98521A5A4C931ACD71E5E527233",
+      "contentSetSha256": "51B8A3C07C24DFDD174DA69CAF1FAA9FA3A81B8103A1FC4066222B4B701CD82A"
+    },
+    {
+      "catalogId": "pcsx2-hd-texture-packs-community-archive-bloody-roar-4-hd-remaster-community-archive-variant-slus-20795-20260912",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "panda-venom-bloody-roar-4-20260722",
+      "reason": "Byte-identical texture set (same file names, sizes and CRC-32 for every texture) already listed under the original author's entry.",
+      "sha256": "57A6629C417FB2D2CBAA89FD6DF45BD73AC9C0B8194DFA82ACA2B019AF24448E",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/iav-bloody-roar-4-slus-20795.zip"
+      ],
+      "batchId": "2026-09-12-018",
+      "sourceSha256": "AAEACB7CB82177A01417B1DCDC0DD1B2249C355AAF23C880B52736FD21AC2390",
+      "manifestSha256": "E80AC8A400C7D35D119213BE9DC81D9570A9AAC8BA56CAB61C0100D7B4B48598",
+      "contentSetSha256": "DFEB5FC52B37226524623B3D280A847CF9FDB6E86E7D826B3BF7DB0B08495CCA"
+    },
+    {
+      "catalogId": "pcsx2-hd-texture-packs-community-archive-call-of-duty-3-hd-remaster-community-archive-variant-slus-21426-20260912",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "panda-venom-call-of-duty-3-20260722",
+      "reason": "Byte-identical texture set (same file names, sizes and CRC-32 for every texture) already listed under the original author's entry.",
+      "sha256": "D832F81DBFB8EBB7910C86FD727EE174E9F3A4DBFF9448156501046B8F104A0C",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/iav-call-of-duty-3-slus-21426.zip"
+      ],
+      "batchId": "2026-09-12-018",
+      "sourceSha256": "75379B055944114CA4C580C7DE3FE49AA618B43336963C11CB31D8575ABC0E6F",
+      "manifestSha256": "86481FA07D26E444DF2886E820611D4B8D76124D30645425F199395A9FF9A41D",
+      "contentSetSha256": "85132240C20FF5962C6D6C723BB2CFDBE9701B89E9E0C0E86AF9AC019835B699"
+    },
+    {
+      "catalogId": "pcsx2-hd-texture-packs-community-mirror-digital-devil-saga-hd-texture-pack-slus-20974-20260912",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "panda-venom-digital-devil-saga-20260722",
+      "reason": "Byte-identical texture set (same file names, sizes and CRC-32 for every texture) already listed under the original author's entry.",
+      "sha256": "E1FCF25F39823CDA34BD079288F187210974AB5BF06D57B9F763D2CBA7F90ADE",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/digital-devil-saga-community-slus-20974.zip"
+      ],
+      "batchId": "2026-09-12-019",
+      "sourceSha256": "DEFC81EF954BE1C362412CB57E06CDCA4E4CD350B99A53DEBDCD8CE5F1F78C9F",
+      "manifestSha256": "34C4E59686E5A6AD602597AF94AD26917E362335EB22426E54B7776BDFFB1EED",
+      "contentSetSha256": "0B69483AB096B39375C97A39415EA28620292EA3CCB539DCFB386E9531A6B895"
+    },
+    {
+      "catalogId": "pcsx2-hd-texture-packs-community-archive-grandia-ii-hd-remaster-community-archive-variant-slus-20194-20260912",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "panda-venom-grandia-ii-20260722",
+      "reason": "Byte-identical texture set (same file names, sizes and CRC-32 for every texture) already listed under the original author's entry.",
+      "sha256": "E6A16C41F404CDB5CB2ACC84E4F7219A163DB4BAFA1872BEE155BE5CB6BDA6A4",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/iav-grandia-ii-slus-20194.zip"
+      ],
+      "batchId": "2026-09-12-018",
+      "sourceSha256": "4F9192A597AAAE680F17D6924D329073ECFA9502C36B5C777C54DC188EF085F1",
+      "manifestSha256": "2237FF48DD6CC50A59806C54DB917C73E8EADD9AC6863CB9CD815F2AA81882E9",
+      "contentSetSha256": "514B5DB4F74B1A736C8FCD5B6E34BB9CD38492DDB28EDFEBC838FC28A293BE94"
+    },
+    {
+      "catalogId": "panda-venom-god-of-war-hd-remaster-community-archive-variant-scus-97399-20260912",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "panda-venom-god-of-war-20260722",
+      "reason": "Byte-identical texture set (same file names, sizes and CRC-32 for every texture) already listed under the original author's entry.",
+      "sha256": "3F6BE55388B58BEABB00E876A66E4CEBED99D308F13D384C6473A4BF319F3157",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/iav-god-of-war-scus-97399.zip"
+      ],
+      "batchId": "2026-09-12-019",
+      "sourceSha256": "27B059AEAC3882AFB7BCCEA250E7AEA62607EED839DE420BD565B1E9B14D2BC9",
+      "manifestSha256": "3E80B1DED2A044ECD826BFF0BA1380C2AB189874665A52678FA5F6C82217719B",
+      "contentSetSha256": "F6485EDEFA4B3E048D900FF4B861CA5F879832BCA38539EB3796E9F1BC0A0FE7"
+    },
+    {
+      "catalogId": "pcsx2-hd-texture-packs-community-archive-fatal-frame-ii-crimson-butterfly-hd-remaster-community-archive-variant-slus-20766-20260912",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "panda-venom-fatal-frame-ii-20260722",
+      "reason": "Byte-identical texture set (same file names, sizes and CRC-32 for every texture) already listed under the original author's entry.",
+      "sha256": "9642DBEE583E8B2B91EA491A707C44BE15C8491C17226C6C01BEDF97E01830F8",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/iav-fatal-frame-ii-crimson-butterfly-slus-20766.zip"
+      ],
+      "batchId": "2026-09-12-018",
+      "sourceSha256": "64493548CCC393F089091FC429D05B606DCAB50C85774C51A1C5861F9676FCD0",
+      "manifestSha256": "D232D4BD4C756D324709B68900884FD77EED54CB19AF64660B3E5EB0DA84D23B",
+      "contentSetSha256": "5C76960D78BD4E725AD9A6D7089A899CB099220972D63C488ACE142778949525"
+    },
+    {
+      "catalogId": "texture-pack-credited-to-c0meg3ts0me-by-the-curated-pcsx2-hd-texture-project-list-original-archive-filename-ico-hd-remaster-community-archive-scus-97113-20260728",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "panda-venom-ico-20260722",
+      "reason": "Byte-identical texture set (same file names, sizes and CRC-32 for every texture) already listed under the original author's entry.",
+      "sha256": "569935EF94E9A53EDD3D7518300B2DBBB71DE48C8F527E0EDBF7BF080CE93E61",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/ia-ico-scus-97113.zip"
+      ],
+      "batchId": "2026-07-28-017",
+      "sourceSha256": "FA73DFA94E390CE4356CCFAD2392C0B9192C739EA429B1BF4E0E95080138AB42",
+      "manifestSha256": "C8578FF5AB3A5265ED2DC26ACFC6BC65460DE8C79C1ECCCDCAD973C088EE3DD7",
+      "contentSetSha256": "F61954E16CD8C26B0AB29668890FF5B527D698FB3A53E325000B552D98292B6C"
+    },
+    {
+      "catalogId": "pcsx2-hd-texture-packs-community-archive-ratchet-clank-hd-remaster-community-archive-variant-scus-97199-20260912",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "panda-venom-ratchet-and-clank-20260722",
+      "reason": "Byte-identical texture set (same file names, sizes and CRC-32 for every texture) already listed under the original author's entry.",
+      "sha256": "FC01B102148FE5042AE2FB94339052A8908E63BC8EA614987A816399D288D810",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/iav-ratchet-clank-scus-97199.zip"
+      ],
+      "batchId": "2026-09-12-018",
+      "sourceSha256": "BA9521B90AE7275B20E1E738E8F9553F2E4FED61B837B4AB2C7B19898DAE297D",
+      "manifestSha256": "97B66DFC95267DEA6ED133CE73EB5418132077E5763662486254A06736210369",
+      "contentSetSha256": "A90974E3415E7A7F2D6A4E294C8E98ABA2E594A41ECB516563E05512FDB58B94"
+    },
+    {
+      "catalogId": "pcsx2-hd-texture-packs-community-mirror-trapt-hd-texture-pack-slus-21255-20260912",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "panda-venom-trapt-20260722",
+      "reason": "Byte-identical texture set (same file names, sizes and CRC-32 for every texture) already listed under the original author's entry.",
+      "sha256": "F671BB5851711AB40628CD81DB03A073B52720AC274FA483D8921313A9E0C419",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/trapt-community-slus-21255.zip"
+      ],
+      "batchId": "2026-09-12-019",
+      "sourceSha256": "7CE42EC05D16315144DF1C7465A93E27FF7B3035BBC0592BC51ACB1E1575DC05",
+      "manifestSha256": "66ECD5786E66DEB94623A53437A3F99EBE401710793679EE78486B69E48B7B4F",
+      "contentSetSha256": "72F40803FD1DDEFA284D8CC7DC4B1615452DECC3D9DA03521C0D84B24A9DB0E9"
+    },
+    {
+      "catalogId": "pcsx2-hd-texture-packs-community-archive-star-wars-episode-iii-revenge-of-the-sith-hd-remaster-community-archive-variant-slus-21143-20260912",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "panda-venom-star-wars-episode-iii-20260722",
+      "reason": "Byte-identical texture set (same file names, sizes and CRC-32 for every texture) already listed under the original author's entry.",
+      "sha256": "D693996BD338B7A60C1E773A64B0EDAF6618DFA418677F5B23E0B719FAA28BF4",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/iav-star-wars-episode-iii-revenge-of-the-sith-slus-21143.zip"
+      ],
+      "batchId": "2026-09-12-018",
+      "sourceSha256": "1A5836F1134A46476145CAD95037F9AD9D31C920D3A850D01FE88F7F1616E6AC",
+      "manifestSha256": "F35D003A5329FE2C85EEA0D335342474A2E6B79FB0D08AEC6A8BD58E5DB9F8E9",
+      "contentSetSha256": "B89FBFE0391E706AA1C53108672F61F6FDA6A529B2092C3E9D5932C2ECF28F0D"
+    },
+    {
+      "catalogId": "hd-vehicle-icon-texture-pack-created-burnout-3-takedown-hd-remaster-community-archive-variant-slus-21050-20260912",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "panda-venom-burnout-3-takedown-20260722",
+      "reason": "Byte-identical texture set (same file names, sizes and CRC-32 for every texture) already listed under the original author's entry.",
+      "sha256": "7478555865F05E9E834F6E71CC3E756C8BFB3C6C35DA100DEB8F724D95FC561E",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/iav-burnout-3-takedown-slus-21050.zip"
+      ],
+      "batchId": "2026-09-12-019",
+      "sourceSha256": "5D5D50ADEE9C0B7737FCA83EEA03F4787D04EE3713B313BA252D463217586C1C",
+      "manifestSha256": "F88F66254CDFC85B06CDE653AE5C5386BBC1D4ED74EAEACA8FC5F3D5ADBB6478",
+      "contentSetSha256": "B70BDCC74BEC46AD2002BE1023BC1D3A26166ED1463CB0137093E630F55DCD4D"
+    },
+    {
+      "catalogId": "bl4ckh4nd-grand-theft-auto-liberty-city-stories-slus-21423-20260728",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "bl4ckh4nd-gta-liberty-city-stories-slus-21423-20260722",
+      "reason": "Byte-identical texture set (same file names, sizes and CRC-32 for every texture) already listed under the original author's entry.",
+      "sha256": "3480B4E82EBE3691594924856677E6A9B8871901EF73C9C34B3383A053300CBD",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/grand-theft-auto-liberty-city-stories-bl4ckh4nd.zip"
+      ],
+      "batchId": "2026-07-28-017",
+      "sourceSha256": "BA7CCB4857B48867F7F57A31B5CBB5E3AB27991DB2DDC9FE55B86AB9A2FDF886",
+      "manifestSha256": "ECBF11EC335E65647907FF12E2212CCFEBC35EFC47A71D2173F237BAFADCA616",
+      "contentSetSha256": "A83975DDF5E6A5C2B0A8DD31C796C14DBD7A21134F4BBA9474A9A4016B37ABF8"
+    },
+    {
+      "catalogId": "bl4ckh4nd-the-simpsons-game-slus-21665-20260728",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "bl4ckh4nd-the-simpsons-game-slus-21665-20260722",
+      "reason": "Same Bl4ckH4nd texture set; this archive additionally ships 16,408 original game dumps under replacements/dumps, doubling the install without adding replacements.",
+      "sha256": "ADE1F2BD880A5651F5A0D11178F4B690C74E4B10A12BC8A44B612D4C54A2CCFA",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/the-simpsons-game-bl4ckh4nd.zip"
+      ],
+      "batchId": "2026-07-28-017",
+      "sourceSha256": "A8A1E9B0023092C5DFA153A1C9C3E10083ACDE7AB4139B780F0290D9DE9FB1DD",
+      "manifestSha256": "695A7769B8BD696DAF84F7ED96C038DB847E86A69A61830BFD57447FD59B9131",
+      "contentSetSha256": "EB800FC8F0006CDAEE604001B74053542E14422AFD7B1CB7788E1B136353F7FD"
+    },
+    {
+      "catalogId": "siggy-wiggy-woo-nfs-hot-pursuit-2-1.1",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "siggy-wiggy-woo-need-for-speed-hot-pursuit-2-slus-20362-20260728",
+      "reason": "Same Siggy_Wiggy_Woo pack; the kept archive contains all 1,315 of these textures plus one more.",
+      "sha256": "02A195618E4C7996C420CD990F6AEFE6AC87FE541FECB49D29F099FB8B8E6834",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/nfs-hot-pursuit-2-emucorex.zip"
+      ]
+    },
+    {
+      "catalogId": "pcsx2-hd-texture-packs-community-archive-aliens-versus-predator-extinction-hd-remaster-community-archive-variant-slus-20147-20260912",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "callofcthuloo-avp-extinction-android-slus-20147-20260726",
+      "reason": "Anonymous archive copy of callofcthuloo's Android 1080p edition (522 of 523 textures identical).",
+      "sha256": "4C4AC635F918DDFD8773B92EEA68EC7815425909410B1FD28248C5F775032848",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/iav-aliens-versus-predator-extinction-slus-20147.zip"
+      ],
+      "batchId": "2026-09-12-018",
+      "sourceSha256": "C23AEA1DEEBA84E45CF513C19F14457C8D6C36B2474F0D7A083F50EB2ED2C41D",
+      "manifestSha256": "3368456E4136C6CED291C2EBAF8E667BC5D0F364C9DFFF66AAB7AB0F02CADB2D",
+      "contentSetSha256": "8F1DA8879475727FA29A8D186F90949D6D02497DCC0C2EF68F9C4BB14EB8B897"
+    },
+    {
+      "catalogId": "realism-texture-mod-created-let-s-make-a-soccer-team-realism-mod-v1-4a-texture-pack-sles-54151-20260728",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "realism-texture-mod-created-let-s-make-a-soccer-team-realism-mod-v1-5-texture-pack-sles-54151-20260728",
+      "reason": "Superseded release of the same NexxusDrakoMultimedia mod; V1.5 replaces V1.4a.",
+      "sha256": "07E1889B06A1C7130ECF0EFEED280CF5C6DE54CDC3B114D8B6D894EC54FC8A30",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/github-lmast-realism-nexxusdrako-v1.4a.zip"
+      ],
+      "batchId": "2026-07-28-017",
+      "sourceSha256": "CA5CBD7BCCFFC5AA5BDD6B37DDA95C8425560B7B640B18D3DBBDF25BB6214734",
+      "manifestSha256": "6AD622665C446F46E8B94D31C8BDAB4C53698A92F91B8886BA35B5724FE89346",
+      "contentSetSha256": "051A9E88ADE4A6BDBA2DCA8CFE200BFC4D5A4F1D55D9C4CC5EE296F0832D2892"
+    },
+    {
+      "catalogId": "realism-texture-mod-created-let-s-make-a-soccer-team-realism-mod-v1-4b-texture-pack-sles-54151-20260728",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "realism-texture-mod-created-let-s-make-a-soccer-team-realism-mod-v1-5-texture-pack-sles-54151-20260728",
+      "reason": "Superseded release of the same NexxusDrakoMultimedia mod; V1.5 replaces V1.4b.",
+      "sha256": "A1BB0572E36253AC01A32D8E232621FEFF893BD91FFB588B27C7E90A7C8923BD",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/github-lmast-realism-nexxusdrako-v1.4b.zip"
+      ],
+      "batchId": "2026-07-28-017",
+      "sourceSha256": "E0725AFEE4173395B38EC177AA777E93195C633BDE67A836CA78D6EAFC85FA0C",
+      "manifestSha256": "029A8EF48D8313D3212EC2BC74DA64E42525B64B3C4F8DA300307E0AED1C5805",
+      "contentSetSha256": "95E427E3297AF8D4EBC28F6A4AE120478BAB1B2B81410A0DA43AED65DDEE58D6"
+    },
+    {
+      "catalogId": "realism-texture-mod-created-let-s-make-a-soccer-team-realism-mod-v1-4c-texture-pack-sles-54151-20260728",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "realism-texture-mod-created-let-s-make-a-soccer-team-realism-mod-v1-5-texture-pack-sles-54151-20260728",
+      "reason": "Superseded release of the same NexxusDrakoMultimedia mod; V1.5 replaces V1.4c.",
+      "sha256": "251C1CA94F844BFBE1DE9433FBE11846B1C44D2F2E7EEA1370F25AC619678620",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/github-lmast-realism-nexxusdrako-v1.4c.zip"
+      ],
+      "batchId": "2026-07-28-017",
+      "sourceSha256": "D292472DDE108B5F362B915982195787FA0E454B49C953BEC0171F638416F1E4",
+      "manifestSha256": "6915160B55E2AA4554383261B73B933767C0FB038B49193DFF77454679A0064E",
+      "contentSetSha256": "FFFD2E6AF12D56A3EF0AB538173657F374018A1043970307E8E33068522068D1"
+    },
+    {
+      "catalogId": "pcsx2-hd-texture-packs-community-archive-teenage-mutant-ninja-turtles-hd-remaster-community-archive-variant-slus-20716-20260912",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "sal9im-teenage-mutant-ninja-turtles-slus-20716-20260726",
+      "reason": "Anonymous archive copy that is a strict subset of Sal9im's pack (all 1,892 textures are contained in the kept 1,936-texture release).",
+      "sha256": "581D829A70F8D1729130AAD4F97FE2D284866D092237ECB554591EFAE9FB732C",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/iav-teenage-mutant-ninja-turtles-slus-20716.zip"
+      ],
+      "batchId": "2026-09-12-018",
+      "sourceSha256": "C52956E4EB5207E1EE047B5A76CAF1A899F9C670F2677EF60B11F134F9F65556",
+      "manifestSha256": "9E22B1F709994D9E7DCF6B96609406E1D60D2BE90425B5E2CD98C352D29E6925",
+      "contentSetSha256": "C399875DF273A7A3C8C706875F01D97706BDAEBAC1A9C5D9336C590BB87DB232"
+    },
+    {
+      "catalogId": "pcsx2-hd-texture-packs-community-archive-drakan-the-ancients-gates-hd-remaster-community-archive-variant-scus-97128-20260912",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "sombertwilight-drakan-ancients-gates-scus-97128-20260727",
+      "reason": "Anonymous archive copy of SomberTwilight's v1.2 pack (same 896 texture paths, 98% identical content).",
+      "sha256": "323926AD28D4876E7B2FC0CAFDBDCEFEF9D81A4F734A6AFABB1CCA0F93C6AFE9",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/iav-drakan-the-ancients-gates-scus-97128.zip"
+      ],
+      "batchId": "2026-09-12-018",
+      "sourceSha256": "BB553F5A36C431384C83DAACAFF420939D62A0F5096F4EDA1A09503A85C4BD47",
+      "manifestSha256": "086686D9BA6B528DB66B80B3BAE5AC221DB383B0F72C06A3A4144279777F5A47",
+      "contentSetSha256": "C84E9797BF9E05B20B8F7F1771DCB35D19FE8C2A6CF6ED22BA100761358C5520"
+    },
+    {
+      "catalogId": "pcsx2-hd-texture-packs-community-archive-dynasty-warriors-3-hd-remaster-community-archive-variant-slus-20277-20260912",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "sombertwilight-dynasty-warriors-3-xl-slus-20277-20260728",
+      "reason": "Anonymous archive copy of SomberTwilight's pack (94% identical; 97% of it is contained in the kept release).",
+      "sha256": "F808A9B20ECFDAECB6BE805BEE6C2151EBF0E0219D86E6B272341F97A5480F99",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/iav-dynasty-warriors-3-slus-20277.zip"
+      ],
+      "batchId": "2026-09-12-019",
+      "sourceSha256": "DD7D256771E81BBC9C818223D92F697536AB258478857AFD97F2CBDA2E43F60D",
+      "manifestSha256": "A584AADDF0047C5A1FDC8300A9C98C044D3E1975CDE83E1CF40FDC2624C436FE",
+      "contentSetSha256": "E86CBA037F1847081C0C962DA23AFCF1FBDEA93F8E61F708D0B897B872D95010"
+    },
+    {
+      "catalogId": "pcsx2-hd-texture-packs-community-archive-tenchu-fatal-shadows-hd-remaster-community-archive-variant-slus-21129-20260912",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "sombertwilight-tenchu-fatal-shadows-slus-21129-20260728",
+      "reason": "Anonymous archive copy of SomberTwilight's pack; 99% of its textures are contained in the kept, larger release.",
+      "sha256": "303FDF9C083FAE639CF6B22FE0FB8B9E3572EF0D9A5D198960E00A51D6908358",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/iav-tenchu-fatal-shadows-slus-21129.zip"
+      ],
+      "batchId": "2026-09-12-018",
+      "sourceSha256": "D0EDDF78AE086F3887A712C0A6CFE73EA2D8F739709BFECF7B7D6A534DFBB392",
+      "manifestSha256": "55C291438295E5C6B286C8CFAA113E5A1C512AF03DF25F0AB7AF1049CA66C8C4",
+      "contentSetSha256": "92CAA81FFA7396E3202AE17EF9348DADEED89490543FE49C9868BC2E4B0F56AC"
+    },
+    {
+      "catalogId": "xxtherockoxx-silent-hill-origins-slus-21731-20260726",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "xxtherockoxx-silent-hill-origins-hd-remaster-community-archive-variant-slus-21731-20260912",
+      "reason": "Older, smaller xXtherockoXx snapshot; every one of its 5,295 textures is contained in the kept 7,519-texture release.",
+      "sha256": "EAD3FAA3BD8740D3D3BE052DA5B02342CC3E194C9D2737B94BB3F325DEA4FB1A",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/silent-hill-origins-xxtherockoxx-slus-21731.zip"
+      ],
+      "batchId": "2026-07-26-006",
+      "sourceSha256": "8602C60C2BE8F20AA5898A2D58A6517286CFB252E10D445EFD21CD0D782EADA3",
+      "manifestSha256": "30B580F68B79074F5472A55EBC359517CC521AB827E13E702B2B7CC9440950D4",
+      "contentSetSha256": "DCA36F196332DA15383C6FA57FBEC50A713BEEE2056206A6FAAA2F82BDCE35BF"
+    },
+    {
+      "catalogId": "sombertwilight-death-by-degrees-hd-remaster-community-archive-variant-slus-20934-20260912",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "sombertwilight-death-by-degrees-slus-20934-20260726",
+      "reason": "Older SomberTwilight snapshot; 98% of its textures are contained in the kept Somber Edition.",
+      "sha256": "B545D8847491F252C009A3B778744CBFCBF2B2B237C4A6FF75CA7FBEE28AF694",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/iav-death-by-degrees-slus-20934.zip"
+      ],
+      "batchId": "2026-09-12-019",
+      "sourceSha256": "5695731B46E3995095C5233D90E37727F1F2C072AD8F9A54541C63EB549B2550",
+      "manifestSha256": "EDDA84FEEC247B194F06B8E57EB21F8998E5C7A47FE578B4A5FE6AFFE8AE1D27",
+      "contentSetSha256": "4CE9CC1903A962AD2AE5EFC2D74D313AC709E52D63FA4F9930C127D656E4BD1B"
+    },
+    {
+      "catalogId": "pcsx2-hd-texture-packs-community-archive-mortal-kombat-deadly-alliance-hd-remaster-community-archive-variant-slus-20423-20260912",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "reason": "All 801 files use Dolphin (GameCube, game ID GMKE5D) texture names such as gmke5d_00060bff_14.png, which PCSX2-based emulators never load; the source archive was also labelled with the Shaolin Monks serial SLUS-21087.",
+      "sha256": "A9E586AB8D95F01AAF0C9301870693CC5F0E21120ED548205B9CD428234F6653",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/iav-mortal-kombat-deadly-alliance-slus-21087.zip"
+      ],
+      "batchId": "2026-09-12-018",
+      "sourceSha256": "03F2EB1D438AC4E13BC5969F548B39D9B751EBCCE5BCCF2EB3AC38A0C85DA741",
+      "manifestSha256": "5837C078B7FA985F6F45C605FEDDF7CB72650515BEF524E8625A4F91D1AEEC10",
+      "contentSetSha256": "32C1DE28FEEC62F52EE92F2ED2014E73B8132B81486D04676CAB6A8A68F5D23E"
+    },
+    {
+      "catalogId": "texture-pack-credited-to-mvp899-by-the-curated-pcsx2-hd-texture-project-list-original-archive-filename-mortal-kombat-armageddon-premium-edition-hd-remaster-community-archive-slus-21543-20260728",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "ckiscxrsed-mortal-kombat-armageddon-v1-6-slus-21410-20260927",
+      "reason": "Byte-identical texture set (same file names, sizes and CRC-32 for every texture) to ckiscxrsed's own v1.6 release; the archive copy was credited to mvp899 and labelled Premium Edition (SLUS-21543), a serial now listed on the kept entry.",
+      "sha256": "754478967ED591A1B3D42794E0466D332851C7F067EFD84BE1A4E6E1C07D3480",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/ia-mortal-kombat-armageddon-premium-edition-slus-21543.zip.part001",
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/ia-mortal-kombat-armageddon-premium-edition-slus-21543.zip.part002"
+      ],
+      "batchId": "2026-07-28-017",
+      "sourceSha256": "6DD51C35B5EB7BBA575E39DCC8959F7024D2A661827B4B525B4EFC03E1655BD1",
+      "manifestSha256": "ED3842D75986E7E294DECC206E8D9FC3ADEABCBEF65BA1FAF28D7FACD87CAF69",
+      "contentSetSha256": "DDC11364EA2DC1ABEDC7D9B5E019298582844E429D4D17E4B677D90224E3948B"
+    },
+    {
+      "catalogId": "ai-upscaled-hd-texture-pack-created-mortal-kombat-armageddon-hd-v1-5-texture-pack-slus-21410-20260728",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "ckiscxrsed-mortal-kombat-armageddon-v1-6-slus-21410-20260927",
+      "reason": "Superseded release: every texture of ckiscxrsed's v1.5 is contained unchanged in the listed v1.6.",
+      "sha256": "BAB9E9D96A844ED61DB8303F62B34B48B96FA12D1D2F021D8C13C36B64126962",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/github-mortal-kombat-armageddon-ckiscxrsed-v1.5.zip"
+      ],
+      "batchId": "2026-07-28-017",
+      "sourceSha256": "315C762C3098323DCF0C7713B9BA0D121304F434E09396826F18604520E7593C",
+      "manifestSha256": "33EA416A2958B0DA1E7494D6136701B89D033243D603CC9F2068B0DD5FBB4BDF",
+      "contentSetSha256": "83D67248D92D3D100B9018B83EDC09A176A2A89066FC760394DF93C70744D110"
+    },
+    {
+      "catalogId": "original-texture-creator-is-not-identified-in-the-public-mirror-preserved-by-the-pcsx2-hd-texture-packs-community-archive-tmnt-hd-remaster-community-archive-slus-21595-20260728",
+      "retiredAt": "2026-12-16T00:00:00Z",
+      "duplicateOf": "sal9im-tmnt-2007-default-ui-slus-21595-20260927",
+      "reason": "Byte-identical texture set (same file names, sizes and CRC-32 for every texture) to Sal9im's own TMNT 2007 release, which credits the author and source thread.",
+      "sha256": "0FD20D95E113376082A6D866F3B749241A6CB0EE6ECA05F8CB20A6FBDF155EEF",
+      "downloadUrls": [
+        "https://github.com/sashkinbro/EmuCoreX-Textures/releases/download/texture-catalog-2026-07-22/ia-tmnt-slus-21595.zip"
+      ],
+      "batchId": "2026-07-28-017",
+      "sourceSha256": "B39E7282B479DE92A38CABAD1741B170A1BBA57E86F8918C750022E1F6D838FF",
+      "manifestSha256": "EDD6FB952BC3BD04C56E028714301FCCD5CD25875E69517CB214A52C22037561",
+      "contentSetSha256": "FC4B2A607EA97DBB707CBDE229E91FADC4C2126CFA7C8A29470105ED063CE37C"
     }
   ]
 }

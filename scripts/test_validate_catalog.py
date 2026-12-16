@@ -82,6 +82,7 @@ class ValidateCatalogTest(unittest.TestCase):
             "batches": [
                 {
                     "id": "test-batch",
+                    "verifiedAt": "2026-01-01T00:00:00Z",
                     "entries": [
                         {
                             "catalogId": "variant-pack",
@@ -133,6 +134,95 @@ class ValidateCatalogTest(unittest.TestCase):
         message = self.run_catalog([catalog_entry])
 
         self.assertIn("parts sizes do not match sizeBytes", message)
+
+    def test_accepts_variant_that_ends_the_name(self) -> None:
+        first = entry("first", url="https://example.com/a.zip", digest="A" * 64)
+        first["name"] = "Pack \u2014 DDS"
+        first["variant"] = "DDS"
+        second = entry("second", url="https://example.com/b.zip", digest="B" * 64)
+        second["name"] = "Pack \u2014 PNG"
+        second["variant"] = "PNG"
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "textures.json").write_text(
+                json.dumps(
+                    {
+                        "schemaVersion": 1,
+                        "generatedAt": "2026-01-01T00:00:00Z",
+                        "entries": [first, second],
+                    }
+                ),
+                encoding="utf-8",
+            )
+            output = io.StringIO()
+            with patch.object(validate_catalog, "ROOT", root):
+                with contextlib.redirect_stdout(output):
+                    validate_catalog.main()
+        self.assertIn("Catalog valid: 2 entries", output.getvalue())
+
+    def test_codeload_archives_must_be_pinned_to_a_commit(self) -> None:
+        self.assertTrue(
+            validate_catalog.CODELOAD_ZIP_RE.fullmatch(
+                "https://codeload.github.com/author/pack/zip/" + "0123456789" * 4
+            )
+        )
+        for url in (
+            "https://codeload.github.com/author/pack/zip/refs/heads/main",
+            "https://codeload.github.com/author/pack/zip/main",
+            "https://codeload.github.com/author/pack/tar.gz/" + "0123456789" * 4,
+        ):
+            with self.subTest(url=url):
+                self.assertIsNone(validate_catalog.CODELOAD_ZIP_RE.fullmatch(url))
+
+    def test_rejects_variant_missing_from_name_and_duplicate_names(self) -> None:
+        first = entry("first", url="https://example.com/a.zip", digest="A" * 64)
+        first["name"] = "Same Pack"
+        first["variant"] = "DDS"
+        second = entry("second", url="https://example.com/b.zip", digest="B" * 64)
+        second["name"] = "same pack"
+
+        message = self.run_catalog([first, second])
+
+        self.assertIn("name must end with", message)
+        self.assertIn("duplicate pack name", message)
+
+    def test_rejects_unknown_fields_sentence_authors_and_bad_timestamps(self) -> None:
+        catalog_entry = entry("pack", url="https://example.com/a.zip", digest="A" * 64)
+        catalog_entry["authors"] = [
+            "Texture pack credited to Someone by a list; original archive filename"
+        ]
+        catalog_entry["region"] = "PAL"
+        catalog_entry["updatedAt"] = "09/12/2026 21:54:46"
+
+        message = self.run_catalog([catalog_entry])
+
+        self.assertIn("unknown fields: region", message)
+        self.assertIn("authors must list names", message)
+        self.assertIn("updatedAt must be an ISO 8601 date-time", message)
+
+    def test_retired_ledger_must_be_consistent(self) -> None:
+        kept = entry("kept", url="https://example.com/kept.zip", digest="A" * 64)
+        audit = {
+            "schemaVersion": 1,
+            "batches": [],
+            "retired": [
+                {
+                    "catalogId": "kept",
+                    "retiredAt": "2026-01-01T00:00:00Z",
+                    "duplicateOf": "missing",
+                    "reason": "duplicate",
+                    "sha256": "A" * 64,
+                    "downloadUrls": ["http://example.com/old.zip"],
+                }
+            ],
+        }
+
+        message = self.run_catalog([kept], audit)
+
+        self.assertIn("catalogId is still listed in textures.json", message)
+        self.assertIn("duplicateOf must reference a listed catalog id", message)
+        self.assertIn("downloadUrls must list HTTPS URLs", message)
+        self.assertIn("republishes a retired archive", message)
 
 
 if __name__ == "__main__":

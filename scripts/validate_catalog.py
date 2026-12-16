@@ -13,11 +13,49 @@ MAX_CATALOG_BYTES = 8 * 1024 * 1024
 MAX_TEXTURE_ARCHIVE_BYTES = 16 * 1024 * 1024 * 1024
 MAX_TEXTURE_PART_BYTES = 2 * 1024 * 1024 * 1024
 MAX_TEXTURE_FILE_COUNT = 50_000
+MAX_VARIANT_LENGTH = 40
+MAX_AUTHOR_LENGTH = 64
+VARIANT_SEPARATOR = " \u2014 "
+# GitHub repository archives pinned to a full commit SHA (immutable; EmuCoreX
+# strips the REPO-SHA/ root folder).
+CODELOAD_ZIP_RE = re.compile(r"https://codeload\.github\.com/[^/]+/[^/]+/zip/[0-9a-f]{40}")
+TIMESTAMP_RE = re.compile(
+    r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(\.\d+)?(Z|[+-]\d{2}:\d{2})$"
+)
+ENTRY_FIELDS = {
+    "id",
+    "name",
+    "variant",
+    "gameTitle",
+    "serials",
+    "version",
+    "authors",
+    "credits",
+    "description",
+    "downloadUrl",
+    "sourceUrl",
+    "license",
+    "sizeBytes",
+    "sha256",
+    "fileCount",
+    "previewUrls",
+    "parts",
+    "updatedAt",
+    "correctionHistory",
+}
 
 
 def valid_https(value: object) -> bool:
     parsed = urlparse(str(value))
     return parsed.scheme == "https" and bool(parsed.netloc)
+
+
+def valid_timestamp(value: object) -> bool:
+    return isinstance(value, str) and bool(TIMESTAMP_RE.fullmatch(value))
+
+
+def non_empty_text(value: object) -> bool:
+    return isinstance(value, str) and bool(value.strip())
 
 
 def main() -> None:
@@ -28,6 +66,8 @@ def main() -> None:
     errors: list[str] = []
     if data.get("schemaVersion") != 1:
         errors.append("schemaVersion must be 1")
+    if not valid_timestamp(data.get("generatedAt")):
+        errors.append("generatedAt must be an ISO 8601 date-time such as 2026-01-01T00:00:00Z")
     entries = data.get("entries")
     if not isinstance(entries, list):
         errors.append("entries must be an array")
@@ -36,8 +76,62 @@ def main() -> None:
     download_urls: dict[str, str] = {}
     archive_hashes: dict[str, str] = {}
     catalog_by_id: dict[str, dict[str, object]] = {}
+    names: dict[str, str] = {}
     for index, entry in enumerate(entries):
         label = f"entries[{index}]"
+        if not isinstance(entry, dict):
+            errors.append(f"{label} must be an object")
+            continue
+        history = entry.get("correctionHistory", [])
+        if not isinstance(history, list) or not all(
+            isinstance(item, dict)
+            and re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(item.get("date", "")))
+            and non_empty_text(item.get("reason"))
+            and set(item) <= {"date", "reason", "previousDownloadUrl", "previousSha256"}
+            and (
+                "previousSha256" not in item
+                or HASH_RE.fullmatch(str(item["previousSha256"]).upper())
+            )
+            for item in history
+        ):
+            errors.append(
+                f"{label}.correctionHistory must list objects with a date, a reason and "
+                "optional previousDownloadUrl/previousSha256"
+            )
+        unknown = sorted(set(entry) - ENTRY_FIELDS)
+        if unknown:
+            errors.append(f"{label} has unknown fields: {', '.join(unknown)}")
+        for field in ("name", "gameTitle", "version"):
+            if not non_empty_text(entry.get(field)):
+                errors.append(f"{label}.{field} must be non-empty text")
+        name = str(entry.get("name", ""))
+        name_key = name.strip().casefold()
+        if name_key in names:
+            errors.append(
+                f"duplicate pack name: {name!r} ({names[name_key]} and {entry.get('id')}); "
+                "add a variant label that tells the packs apart"
+            )
+        elif name_key:
+            names[name_key] = str(entry.get("id"))
+        if "variant" in entry:
+            variant = entry["variant"]
+            if (
+                not non_empty_text(variant)
+                or variant != variant.strip()
+                or len(variant) > MAX_VARIANT_LENGTH
+            ):
+                errors.append(
+                    f"{label}.variant must be trimmed text of at most {MAX_VARIANT_LENGTH} characters"
+                )
+            elif not name.endswith(VARIANT_SEPARATOR + variant) or len(name) == len(
+                VARIANT_SEPARATOR + variant
+            ):
+                errors.append(
+                    f"{label}.name must end with ' \u2014 {variant}' so applications that "
+                    "ignore variant still show it"
+                )
+        if "updatedAt" in entry and not valid_timestamp(entry.get("updatedAt")):
+            errors.append(f"{label}.updatedAt must be an ISO 8601 date-time")
         entry_id = entry.get("id")
         if not isinstance(entry_id, str) or not entry_id.strip():
             errors.append(f"{label}.id is required")
@@ -61,7 +155,9 @@ def main() -> None:
             parts = []
         if parts and len(parts) < 2:
             errors.append(f"{label}.parts must contain at least two parts")
-        if not parts and not download_url.lower().endswith(".zip"):
+        if not parts and not (
+            download_url.lower().endswith(".zip") or CODELOAD_ZIP_RE.fullmatch(download_url)
+        ):
             errors.append(f"{label}.downloadUrl must point to a ZIP archive")
         part_size_total = 0
         part_urls: set[str] = set()
@@ -119,8 +215,23 @@ def main() -> None:
             errors.append(f"{label}.sizeBytes exceeds the application's 16 GiB limit")
         if isinstance(entry.get("fileCount"), int) and entry["fileCount"] > MAX_TEXTURE_FILE_COUNT:
             errors.append(f"{label}.fileCount exceeds the application's 50,000-file limit")
-        if not entry.get("authors"):
+        authors = entry.get("authors")
+        if not isinstance(authors, list) or not authors:
             errors.append(f"{label}.authors must not be empty")
+        else:
+            for author in authors:
+                if (
+                    not non_empty_text(author)
+                    or author != author.strip()
+                    or len(author) > MAX_AUTHOR_LENGTH
+                    or ";" in author
+                ):
+                    errors.append(
+                        f"{label}.authors must list names (trimmed, at most "
+                        f"{MAX_AUTHOR_LENGTH} characters, no sentences): {author!r}"
+                    )
+        if len(set(map(str, authors or []))) != len(authors or []):
+            errors.append(f"{label}.authors contains duplicates")
         for preview in entry.get("previewUrls", []):
             if not valid_https(preview):
                 errors.append(f"{label}.previewUrls contains an invalid URL")
@@ -138,8 +249,64 @@ def main() -> None:
         audit_normalized_hashes: set[str] = set()
         audit_manifest_hashes: set[str] = set()
         audit_content_hashes: set[str] = set()
+        retired = audit.get("retired", [])
+        if not isinstance(retired, list):
+            errors.append("catalog-audit.json retired must be an array")
+            retired = []
+        retired_ids: set[str] = set()
+        retired_archive_hashes: set[str] = set()
+        for retired_index, record in enumerate(retired):
+            retired_label = f"catalog-audit.retired[{retired_index}]"
+            if not isinstance(record, dict):
+                errors.append(f"{retired_label} must be an object")
+                continue
+            retired_id = record.get("catalogId")
+            if not non_empty_text(retired_id):
+                errors.append(f"{retired_label}.catalogId must be non-empty text")
+                continue
+            if retired_id in catalog_by_id:
+                errors.append(f"{retired_label}.catalogId is still listed in textures.json")
+            if retired_id in retired_ids:
+                errors.append(f"duplicate retired catalogId: {retired_id}")
+            retired_ids.add(str(retired_id))
+            if "duplicateOf" in record and record.get("duplicateOf") not in catalog_by_id:
+                errors.append(f"{retired_label}.duplicateOf must reference a listed catalog id")
+            if not non_empty_text(record.get("reason")):
+                errors.append(f"{retired_label}.reason must be non-empty text")
+            if not valid_timestamp(record.get("retiredAt")):
+                errors.append(f"{retired_label}.retiredAt must be an ISO 8601 date-time")
+            urls = record.get("downloadUrls")
+            if not isinstance(urls, list) or not urls or not all(map(valid_https, urls)):
+                errors.append(f"{retired_label}.downloadUrls must list HTTPS URLs")
+            archive_hash = str(record.get("sha256", "")).upper()
+            if not HASH_RE.fullmatch(archive_hash):
+                errors.append(f"{retired_label}.sha256 must be a SHA-256 digest")
+            else:
+                retired_archive_hashes.add(archive_hash)
+            for field, seen_hashes in (
+                ("sourceSha256", None),
+                ("manifestSha256", audit_manifest_hashes),
+                ("contentSetSha256", audit_content_hashes),
+            ):
+                if field not in record:
+                    continue
+                value = str(record[field]).upper()
+                if not HASH_RE.fullmatch(value):
+                    errors.append(f"{retired_label}.{field} must be a SHA-256 digest")
+                elif seen_hashes is not None:
+                    if value in seen_hashes:
+                        errors.append(f"duplicate retired {field}: {value}")
+                    seen_hashes.add(value)
+        for entry_id, catalog_entry in catalog_by_id.items():
+            if str(catalog_entry.get("sha256", "")).upper() in retired_archive_hashes:
+                errors.append(f"{entry_id} republishes a retired archive")
         for batch_index, batch in enumerate(batches):
             batch_label = f"catalog-audit.batches[{batch_index}]"
+            verified_at = batch.get("verifiedAt")
+            if not valid_timestamp(verified_at) and not re.fullmatch(
+                r"\d{4}-\d{2}-\d{2}", str(verified_at)
+            ):
+                errors.append(f"{batch_label}.verifiedAt must be an ISO 8601 date or date-time")
             audit_entries = batch.get("entries", [])
             if not isinstance(audit_entries, list) or not audit_entries:
                 errors.append(f"{batch_label}.entries must be a non-empty array")
@@ -187,8 +354,20 @@ def main() -> None:
                     )
                     if audit_entry.get("assetName") != expected_asset:
                         errors.append(f"{audit_label}.assetName does not match downloadUrl")
+                hosting = audit_entry.get("hosting")
+                if hosting is not None:
+                    if hosting != "author":
+                        errors.append(f"{audit_label}.hosting must be \"author\" when present")
+                    if not HASH_RE.fullmatch(str(audit_entry.get("derivativeSha256", "")).upper()):
+                        errors.append(
+                            f"{audit_label}.derivativeSha256 must be the normalized check archive digest"
+                        )
+                    if "/sashkinbro/emucorex-textures/" in str(catalog_entry.get("downloadUrl", "")).lower():
+                        errors.append(f"{audit_label} is author-hosted but links this repository")
+                    if catalog_entry.get("parts"):
+                        errors.append(f"{audit_label} is author-hosted but has parts")
                 for compared_id in audit_entry.get("comparedAgainst", []):
-                    if compared_id not in catalog_by_id:
+                    if compared_id not in catalog_by_id and compared_id not in retired_ids:
                         errors.append(
                             f"{audit_label}.comparedAgainst references unknown id: "
                             f"{compared_id}"
